@@ -1,0 +1,2448 @@
+{
+  "cases": 192,
+  "repetitions": 16,
+  "scenarios": {
+    "same_intent_retry": 32,
+    "distinct_intents": 32,
+    "concurrent_intents": 32,
+    "expires_before_commit": 32,
+    "revoked_before_commit": 32,
+    "write_failure_rolls_back": 32
+  },
+  "receipts": 128,
+  "failures": 0,
+  "trials": [
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 0,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 0,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 0,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 0,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 0,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 0,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 1,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 1,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 1,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 1,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 1,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 1,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 2,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 2,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 2,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 2,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 2,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 2,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 3,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 3,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 3,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 3,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 3,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 3,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 4,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 4,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 4,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 4,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 4,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 4,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 5,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 5,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 5,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 5,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 5,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 5,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 6,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 6,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 6,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 6,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 6,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 6,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 7,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 7,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 7,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 7,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 7,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 7,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 8,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 8,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 8,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 8,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 8,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 8,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 9,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 9,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 9,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 9,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 9,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 9,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 10,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 10,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 10,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 10,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 10,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 10,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 11,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 11,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 11,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 11,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 11,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 11,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 12,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 12,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 12,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 12,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 12,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 12,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 13,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 13,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 13,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 13,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 13,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 13,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 14,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 14,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 14,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 14,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 14,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 14,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-A",
+      "repetition": 15,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-A",
+      "repetition": 15,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-A",
+      "repetition": 15,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-A",
+      "repetition": 15,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-A",
+      "repetition": 15,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-A",
+      "repetition": 15,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 0,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 0,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 0,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 0,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 0,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 0,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 1,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 1,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 1,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 1,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 1,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 1,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 2,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 2,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 2,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 2,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 2,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 2,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 3,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 3,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 3,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 3,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 3,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 3,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 4,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 4,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 4,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 4,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 4,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 4,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 5,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 5,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 5,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 5,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 5,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 5,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 6,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 6,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 6,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 6,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 6,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 6,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 7,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 7,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 7,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 7,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 7,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 7,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 8,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 8,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 8,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 8,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 8,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 8,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 9,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 9,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 9,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 9,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 9,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 9,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 10,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 10,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 10,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 10,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 10,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 10,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 11,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 11,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 11,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 11,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 11,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 11,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 12,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 12,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 12,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 12,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 12,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 12,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 13,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 13,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 13,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 13,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 13,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 13,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 14,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 14,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 14,
+      "statuses": [
+        "UNAVAILABLE",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 14,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 14,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 14,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "same_intent_retry",
+      "recipient": "group-B",
+      "repetition": 15,
+      "statuses": [
+        "ACCEPT",
+        "ALREADY_ACCEPTED"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "distinct_intents",
+      "recipient": "group-B",
+      "repetition": 15,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "concurrent_intents",
+      "recipient": "group-B",
+      "repetition": 15,
+      "statuses": [
+        "ACCEPT",
+        "UNAVAILABLE"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    },
+    {
+      "scenario": "expires_before_commit",
+      "recipient": "group-B",
+      "repetition": 15,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "revoked_before_commit",
+      "recipient": "group-B",
+      "repetition": 15,
+      "statuses": [
+        "UNAVAILABLE"
+      ],
+      "consumed": 0,
+      "audit": 0,
+      "outbox": 0,
+      "receipts": 0
+    },
+    {
+      "scenario": "write_failure_rolls_back",
+      "recipient": "group-B",
+      "repetition": 15,
+      "statuses": [
+        "BLOCK",
+        "ACCEPT"
+      ],
+      "consumed": 1,
+      "audit": 1,
+      "outbox": 1,
+      "receipts": 1
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="figure-2" name="Figure 2">
+    <mxGraphModel grid="0" page="1" pageWidth="476" pageHeight="225" pageScale="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=9;fontStyle=1;fontColor=#17283A;" value="Gateway">
+          <mxGeometry as="geometry" x="0.0" y="9" width="66" height="11" />
+        </mxCell>
+        <mxCell id="3" parent="1" edge="1" style="edgeStyle=none;strokeColor=#C8D1DA;strokeWidth=0.85;dashed=1;endArrow=none;endSize=4;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="33" y="28" />
+            <mxPoint as="targetPoint" x="33" y="216" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=9;fontStyle=1;fontColor=#17283A;" value="Object store">
+          <mxGeometry as="geometry" x="121.0" y="9" width="66" height="11" />
+        </mxCell>
+        <mxCell id="5" parent="1" edge="1" style="edgeStyle=none;strokeColor=#C8D1DA;strokeWidth=0.85;dashed=1;endArrow=none;endSize=4;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="154" y="28" />
+            <mxPoint as="targetPoint" x="154" y="216" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=9;fontStyle=1;fontColor=#17283A;" value="Resident OPA">
+          <mxGeometry as="geometry" x="265.0" y="9" width="66" height="11" />
+        </mxCell>
+        <mxCell id="7" parent="1" edge="1" style="edgeStyle=none;strokeColor=#C8D1DA;strokeWidth=0.85;dashed=1;endArrow=none;endSize=4;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="298" y="28" />
+            <mxPoint as="targetPoint" x="298" y="216" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=9;fontStyle=1;fontColor=#17283A;" value="Authority">
+          <mxGeometry as="geometry" x="410.0" y="9" width="66" height="11" />
+        </mxCell>
+        <mxCell id="9" parent="1" edge="1" style="edgeStyle=none;strokeColor=#C8D1DA;strokeWidth=0.85;dashed=1;endArrow=none;endSize=4;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="443" y="28" />
+            <mxPoint as="targetPoint" x="443" y="216" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" parent="1" vertex="1" style="rounded=0;strokeColor=none;fillColor=#EAF4F4;" value="">
+          <mxGeometry as="geometry" x="41" y="166" width="394" height="44" />
+        </mxCell>
+        <mxCell id="11" parent="1" vertex="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=9;fontStyle=0;fontColor=#17283A;" value="Read by digest">
+          <mxGeometry as="geometry" x="39.0" y="36" width="109" height="11" />
+        </mxCell>
+        <mxCell id="12" parent="1" edge="1" style="edgeStyle=none;strokeColor=#4C5D6F;strokeWidth=0.85;dashed=0;endArrow=block;endSize=4;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="36" y="49" />
+            <mxPoint as="targetPoint" x="151" y="49" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" parent="1" vertex="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=9;fontStyle=0;fontColor=#17283A;" value="Immutable bytes">
+          <mxGeometry as="geometry" x="39.0" y="60" width="109" height="11" />
+        </mxCell>
+        <mxCell id="14" parent="1" edge="1" style="edgeStyle=none;strokeColor=#4C5D6F;strokeWidth=0.85;dashed=0;endArrow=block;endSize=4;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="151" y="73" />
+            <mxPoint as="targetPoint" x="36" y="73" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" parent="1" vertex="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=9;fontStyle=0;fontColor=#17283A;" value="Read scope and compare preview revision">
+          <mxGeometry as="geometry" x="39.0" y="84" width="398" height="11" />
+        </mxCell>
+        <mxCell id="16" parent="1" edge="1" style="edgeStyle=none;strokeColor=#4C5D6F;strokeWidth=0.85;dashed=0;endArrow=block;endSize=4;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="36" y="97" />
+            <mxPoint as="targetPoint" x="440" y="97" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" parent="1" vertex="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=9;fontStyle=0;fontColor=#17283A;" value="Evaluate copied scope">
+          <mxGeometry as="geometry" x="39.0" y="108" width="253" height="11" />
+        </mxCell>
+        <mxCell id="18" parent="1" edge="1" style="edgeStyle=none;strokeColor=#4C5D6F;strokeWidth=0.85;dashed=0;endArrow=block;endSize=4;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="36" y="121" />
+            <mxPoint as="targetPoint" x="295" y="121" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="19" parent="1" vertex="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=9;fontStyle=0;fontColor=#17283A;" value="Allowed field set">
+          <mxGeometry as="geometry" x="39.0" y="132" width="253" height="11" />
+        </mxCell>
+        <mxCell id="20" parent="1" edge="1" style="edgeStyle=none;strokeColor=#4C5D6F;strokeWidth=0.85;dashed=0;endArrow=block;endSize=4;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="295" y="145" />
+            <mxPoint as="targetPoint" x="36" y="145" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" parent="1" vertex="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=9;fontStyle=1;fontColor=#146A73;" value="Recheck revision and enqueue confirmed payload">
+          <mxGeometry as="geometry" x="39.0" y="168" width="398" height="11" />
+        </mxCell>
+        <mxCell id="22" parent="1" edge="1" style="edgeStyle=none;strokeColor=#146A73;strokeWidth=0.85;dashed=0;endArrow=block;endSize=4;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="36" y="181" />
+            <mxPoint as="targetPoint" x="440" y="181" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" parent="1" vertex="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=9;fontStyle=1;fontColor=#146A73;" value="Accept or refresh">
+          <mxGeometry as="geometry" x="39.0" y="191" width="398" height="11" />
+        </mxCell>
+        <mxCell id="24" parent="1" edge="1" style="edgeStyle=none;strokeColor=#146A73;strokeWidth=0.85;dashed=0;endArrow=block;endSize=4;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="440" y="204" />
+            <mxPoint as="targetPoint" x="36" y="204" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,78 @@
+{
+  "evaluation": "Synthetic decision outputs only",
+  "requests": 12096,
+  "oracle_mismatch_count": 0,
+  "oracle_mismatch_row_ids": [],
+  "monitor_actions": {
+    "ASK": 6966,
+    "EMERGENCY_RESTRICTED": 3357,
+    "ALLOW": 171,
+    "TRANSFORM": 162,
+    "DENY": 1440
+  },
+  "overbroad_grant_label_outputs_by_monitor_action": {
+    "ASK": 4086,
+    "TRANSFORM": 162,
+    "EMERGENCY_RESTRICTED": 807
+  },
+  "metrics": {
+    "full_matrix": {
+      "grant_label_boolean": {
+        "requests": 12096,
+        "nonempty_outputs": 6048,
+        "overbroad_outputs": 5055,
+        "out_of_scope_fields": 7770,
+        "fully_blocked_eligible_requests": 1728,
+        "eligible_fields": 4902,
+        "eligible_fields_returned": 2598
+      },
+      "scoped_boolean": {
+        "requests": 12096,
+        "nonempty_outputs": 171,
+        "overbroad_outputs": 0,
+        "out_of_scope_fields": 0,
+        "fully_blocked_eligible_requests": 3519,
+        "eligible_fields": 4902,
+        "eligible_fields_returned": 243
+      },
+      "monitor": {
+        "requests": 12096,
+        "nonempty_outputs": 3690,
+        "overbroad_outputs": 0,
+        "out_of_scope_fields": 0,
+        "fully_blocked_eligible_requests": 0,
+        "eligible_fields": 4902,
+        "eligible_fields_returned": 4902
+      }
+    },
+    "no_valid_emergency_permit": {
+      "grant_label_boolean": {
+        "requests": 8064,
+        "nonempty_outputs": 4032,
+        "overbroad_outputs": 3918,
+        "out_of_scope_fields": 6624,
+        "fully_blocked_eligible_requests": 0,
+        "eligible_fields": 288,
+        "eligible_fields_returned": 288
+      },
+      "scoped_boolean": {
+        "requests": 8064,
+        "nonempty_outputs": 114,
+        "overbroad_outputs": 0,
+        "out_of_scope_fields": 0,
+        "fully_blocked_eligible_requests": 108,
+        "eligible_fields": 288,
+        "eligible_fields_returned": 162
+      },
+      "monitor": {
+        "requests": 8064,
+        "nonempty_outputs": 222,
+        "overbroad_outputs": 0,
+        "out_of_scope_fields": 0,
+        "fully_blocked_eligible_requests": 0,
+        "eligible_fields": 288,
+        "eligible_fields_returned": 288
+      }
+    }
+  }
+}

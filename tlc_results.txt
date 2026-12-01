@@ -1,0 +1,8 @@
+Normalized TLC output. Machine paths and transient process details omitted.
+JAR SHA-256: DF7CEF5D37BCCA879817424C001696E07FD094D68A72690449AF3045FD972469
+Model and configuration: Release.tla, Release.cfg
+Workers: 1
+TLC2 Version 2026.11.28.004411 (rev: 40a7882)
+Model checking completed. No error has been found.
+2755 states generated, 729 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 11.

@@ -1,0 +1,34 @@
+{
+  "threshold_ms": 15,
+  "threshold_selection": "descriptive, post hoc",
+  "arms": {
+    "fixed_expected_decision": {
+      "fast_under_15ms": {
+        "n": 61,
+        "median_ms": 5.292,
+        "min_ms": 3.071,
+        "max_ms": 14.993
+      },
+      "slow_at_least_15ms": {
+        "n": 39,
+        "median_ms": 25.319,
+        "min_ms": 15.438,
+        "max_ms": 48.453
+      }
+    },
+    "resident_opa": {
+      "fast_under_15ms": {
+        "n": 34,
+        "median_ms": 6.31,
+        "min_ms": 4.184,
+        "max_ms": 10.304
+      },
+      "slow_at_least_15ms": {
+        "n": 66,
+        "median_ms": 32.97,
+        "min_ms": 17.049,
+        "max_ms": 67.89
+      }
+    }
+  }
+}

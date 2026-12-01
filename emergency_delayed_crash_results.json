@@ -1,0 +1,947 @@
+{
+  "cases": 48,
+  "conditions": [
+    {
+      "delay_ms": 0,
+      "cases": 16,
+      "by_phase": {
+        "staged_before_commit": 8,
+        "committed_before_reply": 8
+      },
+      "trials": [
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-A",
+          "repetition": 0,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-A",
+          "repetition": 1,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-A",
+          "repetition": 2,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-A",
+          "repetition": 3,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-B",
+          "repetition": 0,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-B",
+          "repetition": 1,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-B",
+          "repetition": 2,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-B",
+          "repetition": 3,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-A",
+          "repetition": 0,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-A",
+          "repetition": 1,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-A",
+          "repetition": 2,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-A",
+          "repetition": 3,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-B",
+          "repetition": 0,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-B",
+          "repetition": 1,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-B",
+          "repetition": 2,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-B",
+          "repetition": 3,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        }
+      ]
+    },
+    {
+      "delay_ms": 10,
+      "cases": 16,
+      "by_phase": {
+        "staged_before_commit": 8,
+        "committed_before_reply": 8
+      },
+      "trials": [
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-A",
+          "repetition": 0,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-A",
+          "repetition": 1,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-A",
+          "repetition": 2,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-A",
+          "repetition": 3,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-B",
+          "repetition": 0,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-B",
+          "repetition": 1,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-B",
+          "repetition": 2,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-B",
+          "repetition": 3,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-A",
+          "repetition": 0,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-A",
+          "repetition": 1,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-A",
+          "repetition": 2,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-A",
+          "repetition": 3,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-B",
+          "repetition": 0,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-B",
+          "repetition": 1,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-B",
+          "repetition": 2,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-B",
+          "repetition": 3,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        }
+      ]
+    },
+    {
+      "delay_ms": 30,
+      "cases": 16,
+      "by_phase": {
+        "staged_before_commit": 8,
+        "committed_before_reply": 8
+      },
+      "trials": [
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-A",
+          "repetition": 0,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-A",
+          "repetition": 1,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-A",
+          "repetition": 2,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-A",
+          "repetition": 3,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-B",
+          "repetition": 0,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-B",
+          "repetition": 1,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-B",
+          "repetition": 2,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "staged_before_commit",
+          "recipient": "group-B",
+          "repetition": 3,
+          "after_restart_before_retry": {
+            "consumed": 0,
+            "audit": 0,
+            "outbox": 0,
+            "receipts": 0
+          },
+          "retry": "ACCEPT",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-A",
+          "repetition": 0,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-A",
+          "repetition": 1,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-A",
+          "repetition": 2,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-A",
+          "repetition": 3,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-B",
+          "repetition": 0,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-B",
+          "repetition": 1,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-B",
+          "repetition": 2,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        },
+        {
+          "phase": "committed_before_reply",
+          "recipient": "group-B",
+          "repetition": 3,
+          "after_restart_before_retry": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 0
+          },
+          "retry": "ALREADY_ACCEPTED",
+          "other_intent": "UNAVAILABLE",
+          "final": {
+            "consumed": 1,
+            "audit": 1,
+            "outbox": 1,
+            "receipts": 1
+          }
+        }
+      ]
+    }
+  ]
+}

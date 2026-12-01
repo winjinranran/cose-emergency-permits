@@ -1,0 +1,2031 @@
+{
+  "cases": 224,
+  "summary": {
+    "strict": {
+      "ACCEPT": 16,
+      "REFRESH": 96
+    },
+    "equivalent": {
+      "ACCEPT": 48,
+      "REFRESH": 64
+    }
+  },
+  "trials": [
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "unchanged",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "same_scope_new_revision",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "drop_field_absent_from_object",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "ACCEPT",
+      "receipt": true,
+      "confirmed_match": true
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "narrow_confirmed_projection",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "withdraw_all",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "broaden_current_projection",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-A",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 0,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 1,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 2,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 3,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 4,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 5,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 6,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "strict",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    },
+    {
+      "condition": "change_after_evaluation",
+      "recipient": "group-B",
+      "repetition": 7,
+      "arm": "equivalent",
+      "status": "REFRESH",
+      "receipt": false,
+      "confirmed_match": null
+    }
+  ]
+}

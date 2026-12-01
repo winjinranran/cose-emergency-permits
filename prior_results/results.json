@@ -1,0 +1,148 @@
+{
+  "opa_version": "Version: 1.23.0\nBuild Commit: 7c0ba9de299900febb624e46c8255fdf97847b12\nBuild Timestamp: 2026-11-26T17:33:33Z\nBuild Hostname: \nGo Version: go1.27.4\nPlatform: windows/amd64\nRego Version: v1\nWebAssembly: available\n",
+  "sqlite_version": "3.53.1",
+  "matrix_size": 12096,
+  "mapping_mismatches": [],
+  "actions": {
+    "ASK": 6966,
+    "EMERGENCY_RESTRICTED": 3357,
+    "ALLOW": 171,
+    "TRANSFORM": 162,
+    "DENY": 1440
+  },
+  "receiver_checks": [
+    {
+      "case": "full_scope",
+      "action": "ALLOW",
+      "received_fields": [
+        "name",
+        "phone",
+        "role"
+      ],
+      "audit_written": false
+    },
+    {
+      "case": "field_projection",
+      "action": "TRANSFORM",
+      "received_fields": [
+        "name",
+        "role"
+      ],
+      "audit_written": false
+    },
+    {
+      "case": "recipient_scope",
+      "action": "ASK",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "purpose_scope",
+      "action": "ASK",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "expired_record",
+      "action": "ASK",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "unverified_record",
+      "action": "ASK",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "no_consent_no_recommendation",
+      "action": "ASK",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "no_consent_ai_recommendation",
+      "action": "ASK",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "no_consent_human_recommendation",
+      "action": "ASK",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "request_without_verified_emergency_permit",
+      "action": "ASK",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "verified_emergency_permit",
+      "action": "EMERGENCY_RESTRICTED",
+      "received_fields": [
+        "name",
+        "role"
+      ],
+      "audit_written": true
+    },
+    {
+      "case": "verified_denial",
+      "action": "DENY",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "revocation_after_preview",
+      "action": "REFRESH",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "revocation_after_preview_after_refresh",
+      "action": "DENY",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "scope_change_after_preview",
+      "action": "REFRESH",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "scope_change_after_preview_after_refresh",
+      "action": "TRANSFORM",
+      "received_fields": [
+        "name",
+        "role"
+      ],
+      "audit_written": false
+    },
+    {
+      "case": "recipient_change_after_preview",
+      "action": "REFRESH",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "recipient_change_after_preview_after_refresh",
+      "action": "ASK",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "projection_service_unavailable",
+      "action": "BLOCK",
+      "received_fields": [],
+      "audit_written": false
+    },
+    {
+      "case": "audit_store_unavailable",
+      "action": "BLOCK",
+      "received_fields": [],
+      "audit_written": false
+    }
+  ]
+}

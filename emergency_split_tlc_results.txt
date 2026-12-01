@@ -1,0 +1,23 @@
+Normalized TLC output. Machine paths and transient process details omitted.
+JAR SHA-256: DF7CEF5D37BCCA879817424C001696E07FD094D68A72690449AF3045FD972469
+Workers: 1
+TLC2 Version 2026.11.28.004411 (rev: 40a7882)
+Model constants: Intents = {intentA, intentB, intentC}, Permits = {permitA, permitB}, NoPermit = noPermit
+
+Run 1. Falsification control. Configuration: EmergencyPermit.tla, EmergencyPermitSplit.cfg (SplitWrite = TRUE)
+Invariants: OneSpend, AtomicAcceptance, ReceiverSafety, OfflineHasNoPending
+Properties: PermitIsolation, RecoveryKeepsDurable
+Error: Invariant AtomicAcceptance is violated.
+Shortest behavior: Stage(permitA, intentA), then Decide(permitA, intentA, TRUE).
+After the second transition status[permitA] = "consumed" and consumed = {<<permitA, intentA>>}
+while audit = {} and outbox = {}.
+12 states generated, 12 distinct states found, 9 states left on queue.
+The depth of the complete state graph search is 3.
+
+Run 2. Same split-write configuration with AtomicAcceptance withheld.
+Configuration: EmergencyPermit.tla, EmergencyPermitSplitSafe.cfg (SplitWrite = TRUE)
+Invariants: OneSpend, ReceiverSafety, OfflineHasNoPending
+Properties: PermitIsolation, RecoveryKeepsDurable
+Model checking completed. No error has been found.
+50590 states generated, 8748 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 15.

@@ -1,0 +1,2331 @@
+{
+  "cases": 288,
+  "outcomes": {
+    "ACCEPT": 192,
+    "REFRESH": 96
+  },
+  "services": [
+    {
+      "delay_ms": 0,
+      "source_pid": 43136,
+      "receiver_pid": 62284
+    },
+    {
+      "delay_ms": 10,
+      "source_pid": 6064,
+      "receiver_pid": 67580
+    },
+    {
+      "delay_ms": 30,
+      "source_pid": 44708,
+      "receiver_pid": 64952
+    }
+  ],
+  "failures": 0,
+  "trials": [
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 0,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 0,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 0,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 1,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 1,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 1,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 2,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 2,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 2,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 3,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 3,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 3,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 4,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 4,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 4,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 5,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 5,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 5,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 6,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 6,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 6,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 7,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 7,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 7,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 8,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 8,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 8,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 9,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 9,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 9,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 10,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 10,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 10,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 11,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 11,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 11,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 12,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 12,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 12,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 13,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 13,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 13,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 14,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 14,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 14,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 15,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 15,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-A",
+      "repetition": 15,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 0,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 0,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 0,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 1,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 1,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 1,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 2,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 2,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 2,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 3,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 3,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 3,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 4,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 4,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 4,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 5,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 5,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 5,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 6,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 6,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 6,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 7,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 7,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 7,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 8,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 8,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 8,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 9,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 9,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 9,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 10,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 10,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 10,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 11,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 11,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 11,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 12,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 12,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 12,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 13,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 13,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 13,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 14,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 14,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 14,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 15,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 15,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 0,
+      "recipient": "group-B",
+      "repetition": 15,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 0,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 0,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 0,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 1,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 1,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 1,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 2,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 2,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 2,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 3,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 3,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 3,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 4,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 4,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 4,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 5,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 5,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 5,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 6,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 6,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 6,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 7,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 7,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 7,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 8,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 8,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 8,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 9,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 9,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 9,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 10,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 10,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 10,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 11,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 11,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 11,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 12,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 12,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 12,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 13,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 13,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 13,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 14,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 14,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 14,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 15,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 15,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-A",
+      "repetition": 15,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 0,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 0,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 0,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 1,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 1,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 1,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 2,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 2,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 2,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 3,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 3,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 3,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 4,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 4,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 4,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 5,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 5,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 5,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 6,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 6,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 6,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 7,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 7,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 7,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 8,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 8,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 8,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 9,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 9,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 9,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 10,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 10,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 10,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 11,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 11,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 11,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 12,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 12,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 12,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 13,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 13,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 13,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 14,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 14,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 14,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 15,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 15,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 10,
+      "recipient": "group-B",
+      "repetition": 15,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 0,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 0,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 0,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 1,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 1,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 1,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 2,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 2,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 2,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 3,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 3,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 3,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 4,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 4,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 4,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 5,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 5,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 5,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 6,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 6,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 6,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 7,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 7,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 7,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 8,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 8,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 8,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 9,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 9,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 9,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 10,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 10,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 10,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 11,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 11,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 11,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 12,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 12,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 12,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 13,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 13,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 13,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 14,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 14,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 14,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 15,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 15,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-A",
+      "repetition": 15,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 0,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 0,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 0,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 1,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 1,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 1,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 2,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 2,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 2,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 3,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 3,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 3,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 4,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 4,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 4,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 5,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 5,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 5,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 6,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 6,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 6,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 7,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 7,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 7,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 8,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 8,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 8,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 9,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 9,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 9,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 10,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 10,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 10,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 11,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 11,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 11,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 12,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 12,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 12,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 13,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 13,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 13,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 14,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 14,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 14,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 15,
+      "order": "unmodified",
+      "status": "ACCEPT",
+      "receipt": true
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 15,
+      "order": "update_before_commit",
+      "status": "REFRESH",
+      "receipt": false
+    },
+    {
+      "delay_ms": 30,
+      "recipient": "group-B",
+      "repetition": 15,
+      "order": "update_after_accept",
+      "status": "ACCEPT",
+      "receipt": true
+    }
+  ]
+}

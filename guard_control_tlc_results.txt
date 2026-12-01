@@ -1,0 +1,99 @@
+=== EmergencyPermitNoFresh.cfg ===
+TLC2 Version 2026.11.28.004411 (rev: 40a7882)
+Invariant violation: OneSpend
+State 1: <Initial predicate>
+/\ audit = {}
+/\ pending = (intentA :> noPermit @@ intentB :> noPermit @@ intentC :> noPermit)
+/\ received = {}
+/\ consumed = {}
+/\ outbox = {}
+/\ status = (permitA :> "fresh" @@ permitB :> "fresh")
+/\ running = TRUE
+/\ retries = {}
+
+State 2: <Stage(permitA,intentA) line 27, col 5 to line 32, col 80 of module EmergencyPermit>
+/\ audit = {}
+/\ pending = (intentA :> permitA @@ intentB :> noPermit @@ intentC :> noPermit)
+/\ received = {}
+/\ consumed = {}
+/\ outbox = {}
+/\ status = (permitA :> "fresh" @@ permitB :> "fresh")
+/\ running = TRUE
+/\ retries = {}
+
+State 3: <Stage(permitA,intentB) line 27, col 5 to line 32, col 80 of module EmergencyPermit>
+/\ audit = {}
+/\ pending = (intentA :> permitA @@ intentB :> permitA @@ intentC :> noPermit)
+/\ received = {}
+/\ consumed = {}
+/\ outbox = {}
+/\ status = (permitA :> "fresh" @@ permitB :> "fresh")
+/\ running = TRUE
+/\ retries = {}
+
+State 4: <Decide(permitA,intentA,TRUE) line 40, col 5 to line 54, col 47 of module EmergencyPermit>
+/\ audit = {<<permitA, intentA>>}
+/\ pending = (intentA :> noPermit @@ intentB :> permitA @@ intentC :> noPermit)
+/\ received = {}
+/\ consumed = {<<permitA, intentA>>}
+/\ outbox = {<<permitA, intentA>>}
+/\ status = (permitA :> "consumed" @@ permitB :> "fresh")
+/\ running = TRUE
+/\ retries = {}
+
+State 5: <Decide(permitA,intentB,TRUE) line 40, col 5 to line 54, col 47 of module EmergencyPermit>
+/\ audit = {<<permitA, intentA>>, <<permitA, intentB>>}
+/\ pending = (intentA :> noPermit @@ intentB :> noPermit @@ intentC :> noPermit)
+/\ received = {}
+/\ consumed = {<<permitA, intentA>>, <<permitA, intentB>>}
+/\ outbox = {<<permitA, intentA>>, <<permitA, intentB>>}
+/\ status = (permitA :> "consumed" @@ permitB :> "fresh")
+/\ running = TRUE
+/\ retries = {}
+
+=== EmergencyPermitNoOutbox.cfg ===
+TLC2 Version 2026.11.28.004411 (rev: 40a7882)
+Invariant violation: ReceiverSafety
+State 1: <Initial predicate>
+/\ audit = {}
+/\ pending = (intentA :> noPermit @@ intentB :> noPermit @@ intentC :> noPermit)
+/\ received = {}
+/\ consumed = {}
+/\ outbox = {}
+/\ status = (permitA :> "fresh" @@ permitB :> "fresh")
+/\ running = TRUE
+/\ retries = {}
+
+State 2: <Deliver(<<permitA, intentA>>) line 109, col 5 to line 113, col 79 of module EmergencyPermit>
+/\ audit = {}
+/\ pending = (intentA :> noPermit @@ intentB :> noPermit @@ intentC :> noPermit)
+/\ received = {<<permitA, intentA>>}
+/\ consumed = {}
+/\ outbox = {}
+/\ status = (permitA :> "fresh" @@ permitB :> "fresh")
+/\ running = TRUE
+/\ retries = {}
+
+=== ReleaseNoRevision.cfg ===
+TLC2 Version 2026.11.28.004411 (rev: 40a7882)
+Invariant violation: ReceiptSafety
+State 1: <Initial predicate>
+/\ revision = [A |-> 0, B |-> 0]
+/\ active = [A |-> TRUE, B |-> TRUE]
+/\ accepted = [A |-> 3, B |-> 3]
+/\ confirmation = [A |-> 0, B |-> 0]
+/\ delivered = [A |-> 3, B |-> 3]
+
+State 2: <Update("A") line 15, col 5 to line 18, col 54 of module Release>
+/\ revision = [A |-> 1, B |-> 0]
+/\ active = [A |-> TRUE, B |-> TRUE]
+/\ accepted = [A |-> 3, B |-> 3]
+/\ confirmation = [A |-> 0, B |-> 0]
+/\ delivered = [A |-> 3, B |-> 3]
+
+State 3: <Accept("A") line 30, col 5 to line 34, col 62 of module Release>
+/\ revision = [A |-> 1, B |-> 0]
+/\ active = [A |-> TRUE, B |-> TRUE]
+/\ accepted = [A |-> 1, B |-> 3]
+/\ confirmation = [A |-> 0, B |-> 0]
+/\ delivered = [A |-> 3, B |-> 3]

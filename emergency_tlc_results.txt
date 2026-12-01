@@ -1,0 +1,13 @@
+Normalized TLC output. Machine paths and transient process details omitted.
+JAR SHA-256: DF7CEF5D37BCCA879817424C001696E07FD094D68A72690449AF3045FD972469
+Model and configuration: EmergencyPermit.tla, EmergencyPermit.cfg (SplitWrite = FALSE)
+Workers: 1
+TLC2 Version 2026.11.28.004411 (rev: 40a7882)
+Model constants: Intents = {intentA, intentB, intentC}, Permits = {permitA, permitB}, NoPermit = noPermit
+Invariants: OneSpend, AtomicAcceptance, ReceiverSafety, OfflineHasNoPending
+Properties: PermitIsolation, RecoveryKeepsDurable
+Model checking completed. No error has been found.
+<Crash line 76, col 1 to line 76, col 5 of module EmergencyPermit>: 225:2610
+<Restart line 85, col 1 to line 85, col 7 of module EmergencyPermit>: 0:225
+13894 states generated, 3060 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 11.

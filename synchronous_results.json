@@ -1,0 +1,6192 @@
+{
+  "sqlite": "3.53.1",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "opa": "Version: 1.23.0",
+  "journal_mode": "delete",
+  "default_synchronous": 2,
+  "threshold_ms": 15,
+  "warmup_per_arm": 10,
+  "measured_per_arm": 100,
+  "order": [
+    [
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      3
+    ],
+    [
+      2,
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ]
+  ],
+  "summary": {
+    "FULL_fixed": {
+      "all": {
+        "n": 100,
+        "median_total_ms": 6.913,
+        "median_stage_ms": {
+          "object_fetch": 1.117,
+          "scope_read": 0.226,
+          "policy": 0.001,
+          "projection": 0.014,
+          "authority_write": 0.97,
+          "authority_commit_close": 3.074
+        }
+      },
+      "fast": {
+        "n": 61,
+        "median_total_ms": 5.196,
+        "median_stage_ms": {
+          "object_fetch": 0.984,
+          "scope_read": 0.219,
+          "policy": 0.001,
+          "projection": 0.014,
+          "authority_write": 0.81,
+          "authority_commit_close": 3.171
+        }
+      },
+      "slow": {
+        "n": 39,
+        "median_total_ms": 27.165,
+        "median_stage_ms": {
+          "object_fetch": 22.36,
+          "scope_read": 0.267,
+          "policy": 0.002,
+          "projection": 0.016,
+          "authority_write": 1.075,
+          "authority_commit_close": 2.892
+        }
+      }
+    },
+    "FULL_opa": {
+      "all": {
+        "n": 100,
+        "median_total_ms": 23.449,
+        "median_stage_ms": {
+          "object_fetch": 1.08,
+          "scope_read": 0.229,
+          "policy": 1.53,
+          "projection": 0.02,
+          "authority_write": 1.198,
+          "authority_commit_close": 3.051
+        }
+      },
+      "fast": {
+        "n": 34,
+        "median_total_ms": 5.386,
+        "median_stage_ms": {
+          "object_fetch": 0.943,
+          "scope_read": 0.217,
+          "policy": 0.766,
+          "projection": 0.016,
+          "authority_write": 0.578,
+          "authority_commit_close": 2.781
+        }
+      },
+      "slow": {
+        "n": 66,
+        "median_total_ms": 28.551,
+        "median_stage_ms": {
+          "object_fetch": 12.255,
+          "scope_read": 0.238,
+          "policy": 15.259,
+          "projection": 0.026,
+          "authority_write": 1.399,
+          "authority_commit_close": 3.103
+        }
+      }
+    },
+    "NORMAL_fixed": {
+      "all": {
+        "n": 100,
+        "median_total_ms": 5.036,
+        "median_stage_ms": {
+          "object_fetch": 1.1,
+          "scope_read": 0.226,
+          "policy": 0.001,
+          "projection": 0.015,
+          "authority_write": 0.868,
+          "authority_commit_close": 1.986
+        }
+      },
+      "fast": {
+        "n": 64,
+        "median_total_ms": 4.293,
+        "median_stage_ms": {
+          "object_fetch": 1.01,
+          "scope_read": 0.218,
+          "policy": 0.001,
+          "projection": 0.014,
+          "authority_write": 0.615,
+          "authority_commit_close": 2.014
+        }
+      },
+      "slow": {
+        "n": 36,
+        "median_total_ms": 26.572,
+        "median_stage_ms": {
+          "object_fetch": 22.35,
+          "scope_read": 0.295,
+          "policy": 0.002,
+          "projection": 0.02,
+          "authority_write": 1.355,
+          "authority_commit_close": 1.912
+        }
+      }
+    },
+    "NORMAL_opa": {
+      "all": {
+        "n": 100,
+        "median_total_ms": 18.865,
+        "median_stage_ms": {
+          "object_fetch": 1.056,
+          "scope_read": 0.227,
+          "policy": 0.928,
+          "projection": 0.019,
+          "authority_write": 1.202,
+          "authority_commit_close": 2.256
+        }
+      },
+      "fast": {
+        "n": 42,
+        "median_total_ms": 5.06,
+        "median_stage_ms": {
+          "object_fetch": 0.954,
+          "scope_read": 0.216,
+          "policy": 0.746,
+          "projection": 0.017,
+          "authority_write": 0.816,
+          "authority_commit_close": 2.015
+        }
+      },
+      "slow": {
+        "n": 58,
+        "median_total_ms": 27.229,
+        "median_stage_ms": {
+          "object_fetch": 15.858,
+          "scope_read": 0.243,
+          "policy": 14.908,
+          "projection": 0.025,
+          "authority_write": 1.57,
+          "authority_commit_close": 2.445
+        }
+      }
+    }
+  },
+  "samples": [
+    {
+      "block": 0,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 5.0793,
+      "stages_ms": {
+        "object_fetch": 1.5235,
+        "scope_read": 0.1701,
+        "policy": 0.0012,
+        "projection": 0.0125,
+        "authority_write": 0.3718,
+        "authority_commit_close": 2.9971
+      }
+    },
+    {
+      "block": 0,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 25.9935,
+      "stages_ms": {
+        "object_fetch": 22.5088,
+        "scope_read": 0.3033,
+        "policy": 0.9276,
+        "projection": 0.0274,
+        "authority_write": 0.8244,
+        "authority_commit_close": 1.3984
+      }
+    },
+    {
+      "block": 0,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 37.5064,
+      "stages_ms": {
+        "object_fetch": 0.8189,
+        "scope_read": 0.2416,
+        "policy": 20.5606,
+        "projection": 0.0319,
+        "authority_write": 1.2111,
+        "authority_commit_close": 14.6375
+      }
+    },
+    {
+      "block": 0,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 30.5618,
+      "stages_ms": {
+        "object_fetch": 25.502,
+        "scope_read": 0.5109,
+        "policy": 0.0028,
+        "projection": 0.0327,
+        "authority_write": 1.4212,
+        "authority_commit_close": 3.0875
+      }
+    },
+    {
+      "block": 1,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 38.1534,
+      "stages_ms": {
+        "object_fetch": 18.5238,
+        "scope_read": 0.2925,
+        "policy": 15.254,
+        "projection": 0.0303,
+        "authority_write": 1.1183,
+        "authority_commit_close": 2.9288
+      }
+    },
+    {
+      "block": 1,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 25.1253,
+      "stages_ms": {
+        "object_fetch": 20.9263,
+        "scope_read": 0.3727,
+        "policy": 0.0018,
+        "projection": 0.0194,
+        "authority_write": 0.9426,
+        "authority_commit_close": 2.8586
+      }
+    },
+    {
+      "block": 1,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.8286,
+      "stages_ms": {
+        "object_fetch": 1.0517,
+        "scope_read": 0.3174,
+        "policy": 0.0015,
+        "projection": 0.0177,
+        "authority_write": 0.5361,
+        "authority_commit_close": 2.9006
+      }
+    },
+    {
+      "block": 1,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 29.9138,
+      "stages_ms": {
+        "object_fetch": 10.9437,
+        "scope_read": 0.2389,
+        "policy": 14.7691,
+        "projection": 0.0266,
+        "authority_write": 1.6454,
+        "authority_commit_close": 2.2856
+      }
+    },
+    {
+      "block": 2,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 24.7231,
+      "stages_ms": {
+        "object_fetch": 19.3876,
+        "scope_read": 0.2127,
+        "policy": 0.0012,
+        "projection": 0.0136,
+        "authority_write": 0.4422,
+        "authority_commit_close": 4.6578
+      }
+    },
+    {
+      "block": 2,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 5.3585,
+      "stages_ms": {
+        "object_fetch": 0.9166,
+        "scope_read": 0.2052,
+        "policy": 0.7618,
+        "projection": 0.0173,
+        "authority_write": 0.8267,
+        "authority_commit_close": 2.6275
+      }
+    },
+    {
+      "block": 2,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.6081,
+      "stages_ms": {
+        "object_fetch": 0.8285,
+        "scope_read": 0.2106,
+        "policy": 0.6605,
+        "projection": 0.0158,
+        "authority_write": 0.4259,
+        "authority_commit_close": 2.4632
+      }
+    },
+    {
+      "block": 2,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.4143,
+      "stages_ms": {
+        "object_fetch": 0.8289,
+        "scope_read": 0.2079,
+        "policy": 0.0012,
+        "projection": 0.0133,
+        "authority_write": 0.9096,
+        "authority_commit_close": 1.4501
+      }
+    },
+    {
+      "block": 3,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 7.5968,
+      "stages_ms": {
+        "object_fetch": 0.8121,
+        "scope_read": 0.1902,
+        "policy": 0.6536,
+        "projection": 0.0161,
+        "authority_write": 2.0244,
+        "authority_commit_close": 3.897
+      }
+    },
+    {
+      "block": 3,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 30.5155,
+      "stages_ms": {
+        "object_fetch": 26.0014,
+        "scope_read": 0.3495,
+        "policy": 0.0022,
+        "projection": 0.0245,
+        "authority_write": 1.7392,
+        "authority_commit_close": 2.3941
+      }
+    },
+    {
+      "block": 3,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 8.1513,
+      "stages_ms": {
+        "object_fetch": 1.0414,
+        "scope_read": 0.195,
+        "policy": 0.0013,
+        "projection": 0.0138,
+        "authority_write": 1.7339,
+        "authority_commit_close": 5.1624
+      }
+    },
+    {
+      "block": 3,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.3478,
+      "stages_ms": {
+        "object_fetch": 0.8888,
+        "scope_read": 0.2025,
+        "policy": 0.761,
+        "projection": 0.0175,
+        "authority_write": 0.9149,
+        "authority_commit_close": 1.5508
+      }
+    },
+    {
+      "block": 4,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 5.5561,
+      "stages_ms": {
+        "object_fetch": 0.9841,
+        "scope_read": 0.2065,
+        "policy": 0.0012,
+        "projection": 0.0134,
+        "authority_write": 1.6011,
+        "authority_commit_close": 2.7462
+      }
+    },
+    {
+      "block": 4,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 20.0375,
+      "stages_ms": {
+        "object_fetch": 16.6732,
+        "scope_read": 0.3504,
+        "policy": 0.7512,
+        "projection": 0.0165,
+        "authority_write": 0.8602,
+        "authority_commit_close": 1.3824
+      }
+    },
+    {
+      "block": 4,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 28.2675,
+      "stages_ms": {
+        "object_fetch": 1.0713,
+        "scope_read": 0.26,
+        "policy": 20.4335,
+        "projection": 0.0278,
+        "authority_write": 2.0129,
+        "authority_commit_close": 4.4578
+      }
+    },
+    {
+      "block": 4,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 3.7002,
+      "stages_ms": {
+        "object_fetch": 0.9748,
+        "scope_read": 0.1962,
+        "policy": 0.0016,
+        "projection": 0.0139,
+        "authority_write": 0.6055,
+        "authority_commit_close": 1.9041
+      }
+    },
+    {
+      "block": 5,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 44.307,
+      "stages_ms": {
+        "object_fetch": 23.8729,
+        "scope_read": 0.3912,
+        "policy": 14.9473,
+        "projection": 0.0509,
+        "authority_write": 1.9702,
+        "authority_commit_close": 3.0705
+      }
+    },
+    {
+      "block": 5,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 3.5458,
+      "stages_ms": {
+        "object_fetch": 1.0512,
+        "scope_read": 0.2058,
+        "policy": 0.0014,
+        "projection": 0.0137,
+        "authority_write": 0.5025,
+        "authority_commit_close": 1.7676
+      }
+    },
+    {
+      "block": 5,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 5.2322,
+      "stages_ms": {
+        "object_fetch": 1.0351,
+        "scope_read": 0.215,
+        "policy": 0.0014,
+        "projection": 0.0137,
+        "authority_write": 1.1844,
+        "authority_commit_close": 2.7788
+      }
+    },
+    {
+      "block": 5,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 4.2128,
+      "stages_ms": {
+        "object_fetch": 0.9401,
+        "scope_read": 0.2251,
+        "policy": 0.7368,
+        "projection": 0.0173,
+        "authority_write": 0.5258,
+        "authority_commit_close": 1.7641
+      }
+    },
+    {
+      "block": 6,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.4115,
+      "stages_ms": {
+        "object_fetch": 0.9125,
+        "scope_read": 0.202,
+        "policy": 0.0013,
+        "projection": 0.0132,
+        "authority_write": 1.4429,
+        "authority_commit_close": 3.8363
+      }
+    },
+    {
+      "block": 6,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 4.169,
+      "stages_ms": {
+        "object_fetch": 0.8824,
+        "scope_read": 0.2048,
+        "policy": 0.7357,
+        "projection": 0.0158,
+        "authority_write": 0.5044,
+        "authority_commit_close": 1.8225
+      }
+    },
+    {
+      "block": 6,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 5.7815,
+      "stages_ms": {
+        "object_fetch": 0.7977,
+        "scope_read": 0.1968,
+        "policy": 0.6252,
+        "projection": 0.0163,
+        "authority_write": 1.5087,
+        "authority_commit_close": 2.6328
+      }
+    },
+    {
+      "block": 6,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 2.7791,
+      "stages_ms": {
+        "object_fetch": 0.992,
+        "scope_read": 0.2077,
+        "policy": 0.0013,
+        "projection": 0.0137,
+        "authority_write": 0.5075,
+        "authority_commit_close": 1.0535
+      }
+    },
+    {
+      "block": 7,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 45.9263,
+      "stages_ms": {
+        "object_fetch": 24.7262,
+        "scope_read": 0.2569,
+        "policy": 14.5663,
+        "projection": 0.027,
+        "authority_write": 2.1259,
+        "authority_commit_close": 4.2186
+      }
+    },
+    {
+      "block": 7,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.3916,
+      "stages_ms": {
+        "object_fetch": 1.0594,
+        "scope_read": 0.1956,
+        "policy": 0.0012,
+        "projection": 0.0138,
+        "authority_write": 0.4774,
+        "authority_commit_close": 1.6406
+      }
+    },
+    {
+      "block": 7,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 7.2513,
+      "stages_ms": {
+        "object_fetch": 0.8576,
+        "scope_read": 0.2023,
+        "policy": 0.0013,
+        "projection": 0.0136,
+        "authority_write": 1.6431,
+        "authority_commit_close": 4.5296
+      }
+    },
+    {
+      "block": 7,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 13.8445,
+      "stages_ms": {
+        "object_fetch": 0.9168,
+        "scope_read": 0.1969,
+        "policy": 10.7119,
+        "projection": 0.0243,
+        "authority_write": 0.6904,
+        "authority_commit_close": 1.3003
+      }
+    },
+    {
+      "block": 8,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 29.2106,
+      "stages_ms": {
+        "object_fetch": 23.2933,
+        "scope_read": 0.2868,
+        "policy": 0.0015,
+        "projection": 0.0226,
+        "authority_write": 2.0637,
+        "authority_commit_close": 3.5389
+      }
+    },
+    {
+      "block": 8,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.1824,
+      "stages_ms": {
+        "object_fetch": 1.2069,
+        "scope_read": 0.2213,
+        "policy": 0.7457,
+        "projection": 0.0181,
+        "authority_write": 0.751,
+        "authority_commit_close": 1.2278
+      }
+    },
+    {
+      "block": 8,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 29.0678,
+      "stages_ms": {
+        "object_fetch": 0.9218,
+        "scope_read": 0.2173,
+        "policy": 22.0934,
+        "projection": 0.0324,
+        "authority_write": 1.6209,
+        "authority_commit_close": 4.1764
+      }
+    },
+    {
+      "block": 8,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 23.8421,
+      "stages_ms": {
+        "object_fetch": 19.6456,
+        "scope_read": 0.226,
+        "policy": 0.0015,
+        "projection": 0.0142,
+        "authority_write": 1.3748,
+        "authority_commit_close": 2.5761
+      }
+    },
+    {
+      "block": 9,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 37.1268,
+      "stages_ms": {
+        "object_fetch": 18.9069,
+        "scope_read": 0.2258,
+        "policy": 15.2116,
+        "projection": 0.0248,
+        "authority_write": 0.6727,
+        "authority_commit_close": 2.0803
+      }
+    },
+    {
+      "block": 9,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.7383,
+      "stages_ms": {
+        "object_fetch": 0.917,
+        "scope_read": 0.2087,
+        "policy": 0.0013,
+        "projection": 0.0128,
+        "authority_write": 1.0126,
+        "authority_commit_close": 2.5742
+      }
+    },
+    {
+      "block": 9,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.4232,
+      "stages_ms": {
+        "object_fetch": 0.9195,
+        "scope_read": 0.2011,
+        "policy": 0.0012,
+        "projection": 0.0134,
+        "authority_write": 0.3924,
+        "authority_commit_close": 1.8924
+      }
+    },
+    {
+      "block": 9,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 24.3598,
+      "stages_ms": {
+        "object_fetch": 0.8464,
+        "scope_read": 0.2055,
+        "policy": 18.4335,
+        "projection": 0.0272,
+        "authority_write": 1.7693,
+        "authority_commit_close": 3.0733
+      }
+    },
+    {
+      "block": 10,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 5.1534,
+      "stages_ms": {
+        "object_fetch": 1.1975,
+        "scope_read": 0.2095,
+        "policy": 0.0015,
+        "projection": 0.014,
+        "authority_write": 0.3905,
+        "authority_commit_close": 3.3374
+      }
+    },
+    {
+      "block": 10,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 31.2759,
+      "stages_ms": {
+        "object_fetch": 23.4132,
+        "scope_read": 0.2457,
+        "policy": 0.9969,
+        "projection": 0.0197,
+        "authority_write": 1.4089,
+        "authority_commit_close": 5.1869
+      }
+    },
+    {
+      "block": 10,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 18.3919,
+      "stages_ms": {
+        "object_fetch": 1.0331,
+        "scope_read": 0.2291,
+        "policy": 15.5604,
+        "projection": 0.0246,
+        "authority_write": 0.5483,
+        "authority_commit_close": 0.9927
+      }
+    },
+    {
+      "block": 10,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.4605,
+      "stages_ms": {
+        "object_fetch": 0.9222,
+        "scope_read": 0.2117,
+        "policy": 0.0013,
+        "projection": 0.014,
+        "authority_write": 1.2655,
+        "authority_commit_close": 2.0422
+      }
+    },
+    {
+      "block": 11,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 5.1156,
+      "stages_ms": {
+        "object_fetch": 1.183,
+        "scope_read": 0.2449,
+        "policy": 0.8996,
+        "projection": 0.0178,
+        "authority_write": 0.5014,
+        "authority_commit_close": 2.2649
+      }
+    },
+    {
+      "block": 11,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 21.0276,
+      "stages_ms": {
+        "object_fetch": 17.2123,
+        "scope_read": 0.2318,
+        "policy": 0.0015,
+        "projection": 0.0149,
+        "authority_write": 1.6652,
+        "authority_commit_close": 1.8978
+      }
+    },
+    {
+      "block": 11,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 5.3981,
+      "stages_ms": {
+        "object_fetch": 1.0412,
+        "scope_read": 0.2239,
+        "policy": 0.0013,
+        "projection": 0.0145,
+        "authority_write": 0.3931,
+        "authority_commit_close": 3.7207
+      }
+    },
+    {
+      "block": 11,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 5.3762,
+      "stages_ms": {
+        "object_fetch": 0.9084,
+        "scope_read": 0.2084,
+        "policy": 0.7773,
+        "projection": 0.0165,
+        "authority_write": 1.1722,
+        "authority_commit_close": 2.2893
+      }
+    },
+    {
+      "block": 12,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 14.8676,
+      "stages_ms": {
+        "object_fetch": 12.3518,
+        "scope_read": 0.2267,
+        "policy": 0.0013,
+        "projection": 0.014,
+        "authority_write": 0.4955,
+        "authority_commit_close": 1.775
+      }
+    },
+    {
+      "block": 12,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 28.8211,
+      "stages_ms": {
+        "object_fetch": 1.1207,
+        "scope_read": 0.2108,
+        "policy": 22.4205,
+        "projection": 0.0274,
+        "authority_write": 1.5566,
+        "authority_commit_close": 3.4809
+      }
+    },
+    {
+      "block": 12,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 6.2543,
+      "stages_ms": {
+        "object_fetch": 1.0302,
+        "scope_read": 0.2171,
+        "policy": 0.7084,
+        "projection": 0.0163,
+        "authority_write": 0.9338,
+        "authority_commit_close": 3.3443
+      }
+    },
+    {
+      "block": 12,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 27.7333,
+      "stages_ms": {
+        "object_fetch": 23.2967,
+        "scope_read": 0.2428,
+        "policy": 0.0015,
+        "projection": 0.015,
+        "authority_write": 0.6151,
+        "authority_commit_close": 3.5582
+      }
+    },
+    {
+      "block": 13,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 5.5768,
+      "stages_ms": {
+        "object_fetch": 1.0554,
+        "scope_read": 0.2264,
+        "policy": 0.8086,
+        "projection": 0.0162,
+        "authority_write": 1.4058,
+        "authority_commit_close": 2.0604
+      }
+    },
+    {
+      "block": 13,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 27.2284,
+      "stages_ms": {
+        "object_fetch": 23.7081,
+        "scope_read": 0.2358,
+        "policy": 0.0013,
+        "projection": 0.0146,
+        "authority_write": 1.0781,
+        "authority_commit_close": 2.1866
+      }
+    },
+    {
+      "block": 13,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.4819,
+      "stages_ms": {
+        "object_fetch": 0.9575,
+        "scope_read": 0.1996,
+        "policy": 0.0013,
+        "projection": 0.0144,
+        "authority_write": 1.2484,
+        "authority_commit_close": 2.0569
+      }
+    },
+    {
+      "block": 13,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 15.5551,
+      "stages_ms": {
+        "object_fetch": 11.5819,
+        "scope_read": 0.2335,
+        "policy": 1.7255,
+        "projection": 0.0185,
+        "authority_write": 0.4978,
+        "authority_commit_close": 1.4939
+      }
+    },
+    {
+      "block": 14,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 27.1653,
+      "stages_ms": {
+        "object_fetch": 20.7741,
+        "scope_read": 0.2452,
+        "policy": 0.0015,
+        "projection": 0.0159,
+        "authority_write": 1.516,
+        "authority_commit_close": 4.6085
+      }
+    },
+    {
+      "block": 14,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 39.6313,
+      "stages_ms": {
+        "object_fetch": 19.5942,
+        "scope_read": 0.289,
+        "policy": 15.115,
+        "projection": 0.0424,
+        "authority_write": 2.2039,
+        "authority_commit_close": 2.3808
+      }
+    },
+    {
+      "block": 14,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 26.8725,
+      "stages_ms": {
+        "object_fetch": 19.6929,
+        "scope_read": 0.6446,
+        "policy": 1.4786,
+        "projection": 0.0328,
+        "authority_write": 1.8975,
+        "authority_commit_close": 3.1206
+      }
+    },
+    {
+      "block": 14,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.0626,
+      "stages_ms": {
+        "object_fetch": 0.9043,
+        "scope_read": 0.2909,
+        "policy": 0.0015,
+        "projection": 0.0148,
+        "authority_write": 0.498,
+        "authority_commit_close": 1.3498
+      }
+    },
+    {
+      "block": 15,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 32.8874,
+      "stages_ms": {
+        "object_fetch": 25.1932,
+        "scope_read": 0.301,
+        "policy": 1.0947,
+        "projection": 0.0208,
+        "authority_write": 1.923,
+        "authority_commit_close": 4.3506
+      }
+    },
+    {
+      "block": 15,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.1123,
+      "stages_ms": {
+        "object_fetch": 0.9588,
+        "scope_read": 0.363,
+        "policy": 0.0015,
+        "projection": 0.1656,
+        "authority_write": 0.5441,
+        "authority_commit_close": 1.076
+      }
+    },
+    {
+      "block": 15,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.5499,
+      "stages_ms": {
+        "object_fetch": 0.8388,
+        "scope_read": 0.2243,
+        "policy": 0.0011,
+        "projection": 0.0146,
+        "authority_write": 1.2512,
+        "authority_commit_close": 4.2166
+      }
+    },
+    {
+      "block": 15,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 31.0303,
+      "stages_ms": {
+        "object_fetch": 13.0071,
+        "scope_read": 0.2571,
+        "policy": 14.868,
+        "projection": 0.0358,
+        "authority_write": 1.2737,
+        "authority_commit_close": 1.5833
+      }
+    },
+    {
+      "block": 16,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.589,
+      "stages_ms": {
+        "object_fetch": 1.1069,
+        "scope_read": 0.2205,
+        "policy": 0.0014,
+        "projection": 0.0146,
+        "authority_write": 1.4847,
+        "authority_commit_close": 1.7577
+      }
+    },
+    {
+      "block": 16,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 3.8231,
+      "stages_ms": {
+        "object_fetch": 1.0527,
+        "scope_read": 0.1969,
+        "policy": 0.6953,
+        "projection": 0.0164,
+        "authority_write": 0.4649,
+        "authority_commit_close": 1.3934
+      }
+    },
+    {
+      "block": 16,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 23.2739,
+      "stages_ms": {
+        "object_fetch": 15.9349,
+        "scope_read": 0.351,
+        "policy": 0.9854,
+        "projection": 0.0196,
+        "authority_write": 1.9192,
+        "authority_commit_close": 4.06
+      }
+    },
+    {
+      "block": 16,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 19.7528,
+      "stages_ms": {
+        "object_fetch": 17.0945,
+        "scope_read": 0.2996,
+        "policy": 0.002,
+        "projection": 0.0191,
+        "authority_write": 0.5569,
+        "authority_commit_close": 1.7764
+      }
+    },
+    {
+      "block": 17,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 7.2546,
+      "stages_ms": {
+        "object_fetch": 1.0331,
+        "scope_read": 0.2491,
+        "policy": 0.7794,
+        "projection": 0.0166,
+        "authority_write": 1.5202,
+        "authority_commit_close": 3.6525
+      }
+    },
+    {
+      "block": 17,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 28.1959,
+      "stages_ms": {
+        "object_fetch": 24.9163,
+        "scope_read": 0.3253,
+        "policy": 0.0017,
+        "projection": 0.0192,
+        "authority_write": 0.5764,
+        "authority_commit_close": 2.3528
+      }
+    },
+    {
+      "block": 17,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.9931,
+      "stages_ms": {
+        "object_fetch": 1.0605,
+        "scope_read": 0.215,
+        "policy": 0.0014,
+        "projection": 0.0141,
+        "authority_write": 1.4368,
+        "authority_commit_close": 2.2613
+      }
+    },
+    {
+      "block": 17,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 43.2412,
+      "stages_ms": {
+        "object_fetch": 23.7817,
+        "scope_read": 0.2938,
+        "policy": 15.1283,
+        "projection": 0.0555,
+        "authority_write": 1.4109,
+        "authority_commit_close": 2.5662
+      }
+    },
+    {
+      "block": 18,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 7.087,
+      "stages_ms": {
+        "object_fetch": 1.1044,
+        "scope_read": 0.2021,
+        "policy": 0.0014,
+        "projection": 0.0137,
+        "authority_write": 1.3002,
+        "authority_commit_close": 4.461
+      }
+    },
+    {
+      "block": 18,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 24.7613,
+      "stages_ms": {
+        "object_fetch": 1.0615,
+        "scope_read": 0.2107,
+        "policy": 21.1042,
+        "projection": 0.027,
+        "authority_write": 0.8061,
+        "authority_commit_close": 1.5474
+      }
+    },
+    {
+      "block": 18,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 29.7075,
+      "stages_ms": {
+        "object_fetch": 23.514,
+        "scope_read": 0.2276,
+        "policy": 0.8229,
+        "projection": 0.0178,
+        "authority_write": 1.8794,
+        "authority_commit_close": 3.2417
+      }
+    },
+    {
+      "block": 18,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 21.1862,
+      "stages_ms": {
+        "object_fetch": 18.6442,
+        "scope_read": 0.4138,
+        "policy": 0.0025,
+        "projection": 0.0271,
+        "authority_write": 0.7514,
+        "authority_commit_close": 1.3418
+      }
+    },
+    {
+      "block": 19,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 28.7547,
+      "stages_ms": {
+        "object_fetch": 0.9551,
+        "scope_read": 0.213,
+        "policy": 22.2817,
+        "projection": 0.0456,
+        "authority_write": 2.0793,
+        "authority_commit_close": 3.1754
+      }
+    },
+    {
+      "block": 19,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.6589,
+      "stages_ms": {
+        "object_fetch": 1.002,
+        "scope_read": 0.2238,
+        "policy": 0.0014,
+        "projection": 0.0144,
+        "authority_write": 0.5122,
+        "authority_commit_close": 1.9014
+      }
+    },
+    {
+      "block": 19,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.682,
+      "stages_ms": {
+        "object_fetch": 0.9008,
+        "scope_read": 0.2219,
+        "policy": 0.0021,
+        "projection": 0.0147,
+        "authority_write": 0.9183,
+        "authority_commit_close": 2.6208
+      }
+    },
+    {
+      "block": 19,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 31.3778,
+      "stages_ms": {
+        "object_fetch": 12.5676,
+        "scope_read": 0.2668,
+        "policy": 15.5849,
+        "projection": 0.0357,
+        "authority_write": 0.8702,
+        "authority_commit_close": 2.0475
+      }
+    },
+    {
+      "block": 20,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 27.7329,
+      "stages_ms": {
+        "object_fetch": 22.8513,
+        "scope_read": 0.5043,
+        "policy": 0.0321,
+        "projection": 0.0336,
+        "authority_write": 1.9299,
+        "authority_commit_close": 2.3759
+      }
+    },
+    {
+      "block": 20,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 7.1762,
+      "stages_ms": {
+        "object_fetch": 1.4105,
+        "scope_read": 0.3416,
+        "policy": 0.8762,
+        "projection": 0.0197,
+        "authority_write": 0.4927,
+        "authority_commit_close": 4.031
+      }
+    },
+    {
+      "block": 20,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 5.1412,
+      "stages_ms": {
+        "object_fetch": 0.8262,
+        "scope_read": 0.211,
+        "policy": 0.683,
+        "projection": 0.0166,
+        "authority_write": 0.8411,
+        "authority_commit_close": 2.5596
+      }
+    },
+    {
+      "block": 20,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.7286,
+      "stages_ms": {
+        "object_fetch": 0.8889,
+        "scope_read": 0.2063,
+        "policy": 0.0013,
+        "projection": 0.0137,
+        "authority_write": 0.3735,
+        "authority_commit_close": 3.2413
+      }
+    },
+    {
+      "block": 21,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 18.6791,
+      "stages_ms": {
+        "object_fetch": 0.8734,
+        "scope_read": 0.2391,
+        "policy": 14.2748,
+        "projection": 0.0212,
+        "authority_write": 1.2882,
+        "authority_commit_close": 1.9785
+      }
+    },
+    {
+      "block": 21,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 5.6064,
+      "stages_ms": {
+        "object_fetch": 0.9841,
+        "scope_read": 0.234,
+        "policy": 0.0015,
+        "projection": 0.0197,
+        "authority_write": 0.3832,
+        "authority_commit_close": 3.9807
+      }
+    },
+    {
+      "block": 21,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 31.7682,
+      "stages_ms": {
+        "object_fetch": 26.4453,
+        "scope_read": 0.4234,
+        "policy": 0.0021,
+        "projection": 0.0244,
+        "authority_write": 1.846,
+        "authority_commit_close": 3.0216
+      }
+    },
+    {
+      "block": 21,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 6.8011,
+      "stages_ms": {
+        "object_fetch": 1.4574,
+        "scope_read": 0.2227,
+        "policy": 0.7084,
+        "projection": 0.0142,
+        "authority_write": 0.406,
+        "authority_commit_close": 3.989
+      }
+    },
+    {
+      "block": 22,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 27.052,
+      "stages_ms": {
+        "object_fetch": 22.8794,
+        "scope_read": 0.2752,
+        "policy": 0.0014,
+        "projection": 0.0161,
+        "authority_write": 0.9965,
+        "authority_commit_close": 2.8801
+      }
+    },
+    {
+      "block": 22,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 23.4859,
+      "stages_ms": {
+        "object_fetch": 0.904,
+        "scope_read": 0.2017,
+        "policy": 17.8542,
+        "projection": 0.0283,
+        "authority_write": 1.1494,
+        "authority_commit_close": 3.3447
+      }
+    },
+    {
+      "block": 22,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 41.6361,
+      "stages_ms": {
+        "object_fetch": 22.0596,
+        "scope_read": 0.4057,
+        "policy": 14.9844,
+        "projection": 0.0368,
+        "authority_write": 2.0264,
+        "authority_commit_close": 2.1165
+      }
+    },
+    {
+      "block": 22,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.429,
+      "stages_ms": {
+        "object_fetch": 1.1019,
+        "scope_read": 0.2083,
+        "policy": 0.0014,
+        "projection": 0.0141,
+        "authority_write": 0.4834,
+        "authority_commit_close": 2.6164
+      }
+    },
+    {
+      "block": 23,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 27.7837,
+      "stages_ms": {
+        "object_fetch": 0.9806,
+        "scope_read": 0.2461,
+        "policy": 22.7939,
+        "projection": 0.0203,
+        "authority_write": 0.7835,
+        "authority_commit_close": 2.9553
+      }
+    },
+    {
+      "block": 23,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.5863,
+      "stages_ms": {
+        "object_fetch": 1.0101,
+        "scope_read": 0.2239,
+        "policy": 0.0013,
+        "projection": 0.0145,
+        "authority_write": 0.5172,
+        "authority_commit_close": 2.816
+      }
+    },
+    {
+      "block": 23,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 14.6548,
+      "stages_ms": {
+        "object_fetch": 11.2859,
+        "scope_read": 0.2263,
+        "policy": 0.0014,
+        "projection": 0.0146,
+        "authority_write": 1.2295,
+        "authority_commit_close": 1.8936
+      }
+    },
+    {
+      "block": 23,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 6.6577,
+      "stages_ms": {
+        "object_fetch": 1.2647,
+        "scope_read": 0.2657,
+        "policy": 0.8552,
+        "projection": 0.0159,
+        "authority_write": 1.5715,
+        "authority_commit_close": 2.6805
+      }
+    },
+    {
+      "block": 24,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 13.5086,
+      "stages_ms": {
+        "object_fetch": 11.4454,
+        "scope_read": 0.2519,
+        "policy": 0.0013,
+        "projection": 0.0144,
+        "authority_write": 0.6225,
+        "authority_commit_close": 1.17
+      }
+    },
+    {
+      "block": 24,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 5.9199,
+      "stages_ms": {
+        "object_fetch": 1.0779,
+        "scope_read": 0.2018,
+        "policy": 0.7019,
+        "projection": 0.0163,
+        "authority_write": 1.2884,
+        "authority_commit_close": 2.6301
+      }
+    },
+    {
+      "block": 24,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 4.2809,
+      "stages_ms": {
+        "object_fetch": 0.9184,
+        "scope_read": 0.2218,
+        "policy": 0.8323,
+        "projection": 0.0176,
+        "authority_write": 0.4671,
+        "authority_commit_close": 1.82
+      }
+    },
+    {
+      "block": 24,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.8996,
+      "stages_ms": {
+        "object_fetch": 0.8834,
+        "scope_read": 0.2293,
+        "policy": 0.0014,
+        "projection": 0.0139,
+        "authority_write": 1.457,
+        "authority_commit_close": 4.3109
+      }
+    },
+    {
+      "block": 25,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 23.6103,
+      "stages_ms": {
+        "object_fetch": 1.04,
+        "scope_read": 0.2137,
+        "policy": 19.8625,
+        "projection": 0.0221,
+        "authority_write": 1.2894,
+        "authority_commit_close": 1.1787
+      }
+    },
+    {
+      "block": 25,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 7.0624,
+      "stages_ms": {
+        "object_fetch": 0.9371,
+        "scope_read": 0.2018,
+        "policy": 0.0012,
+        "projection": 0.014,
+        "authority_write": 1.1792,
+        "authority_commit_close": 4.7257
+      }
+    },
+    {
+      "block": 25,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.1021,
+      "stages_ms": {
+        "object_fetch": 1.2458,
+        "scope_read": 0.214,
+        "policy": 0.0014,
+        "projection": 0.0146,
+        "authority_write": 0.4838,
+        "authority_commit_close": 1.1388
+      }
+    },
+    {
+      "block": 25,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 24.6571,
+      "stages_ms": {
+        "object_fetch": 1.0569,
+        "scope_read": 0.2236,
+        "policy": 17.9329,
+        "projection": 0.0329,
+        "authority_write": 1.2468,
+        "authority_commit_close": 4.1581
+      }
+    },
+    {
+      "block": 26,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 20.3543,
+      "stages_ms": {
+        "object_fetch": 17.809,
+        "scope_read": 0.2109,
+        "policy": 0.0013,
+        "projection": 0.0145,
+        "authority_write": 0.429,
+        "authority_commit_close": 1.8858
+      }
+    },
+    {
+      "block": 26,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 31.163,
+      "stages_ms": {
+        "object_fetch": 1.1522,
+        "scope_read": 0.2091,
+        "policy": 22.2552,
+        "projection": 0.0205,
+        "authority_write": 2.4438,
+        "authority_commit_close": 5.0778
+      }
+    },
+    {
+      "block": 26,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.1105,
+      "stages_ms": {
+        "object_fetch": 1.4573,
+        "scope_read": 0.2115,
+        "policy": 0.7388,
+        "projection": 0.0166,
+        "authority_write": 0.5667,
+        "authority_commit_close": 1.1161
+      }
+    },
+    {
+      "block": 26,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 29.7361,
+      "stages_ms": {
+        "object_fetch": 24.5595,
+        "scope_read": 0.3526,
+        "policy": 0.0016,
+        "projection": 0.0194,
+        "authority_write": 1.5871,
+        "authority_commit_close": 3.2124
+      }
+    },
+    {
+      "block": 27,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 3.853,
+      "stages_ms": {
+        "object_fetch": 0.9531,
+        "scope_read": 0.2021,
+        "policy": 0.7404,
+        "projection": 0.0191,
+        "authority_write": 0.4639,
+        "authority_commit_close": 1.4706
+      }
+    },
+    {
+      "block": 27,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.5731,
+      "stages_ms": {
+        "object_fetch": 0.9012,
+        "scope_read": 0.2233,
+        "policy": 0.0015,
+        "projection": 0.0141,
+        "authority_write": 1.4224,
+        "authority_commit_close": 2.0074
+      }
+    },
+    {
+      "block": 27,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.6304,
+      "stages_ms": {
+        "object_fetch": 0.9482,
+        "scope_read": 0.2394,
+        "policy": 0.0013,
+        "projection": 0.0147,
+        "authority_write": 1.0559,
+        "authority_commit_close": 4.3677
+      }
+    },
+    {
+      "block": 27,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 16.5734,
+      "stages_ms": {
+        "object_fetch": 1.0572,
+        "scope_read": 0.3417,
+        "policy": 11.9028,
+        "projection": 0.0225,
+        "authority_write": 1.0501,
+        "authority_commit_close": 2.195
+      }
+    },
+    {
+      "block": 28,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.7725,
+      "stages_ms": {
+        "object_fetch": 0.9243,
+        "scope_read": 0.2087,
+        "policy": 0.0013,
+        "projection": 0.0143,
+        "authority_write": 1.1224,
+        "authority_commit_close": 1.4983
+      }
+    },
+    {
+      "block": 28,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 15.0661,
+      "stages_ms": {
+        "object_fetch": 0.9911,
+        "scope_read": 0.3661,
+        "policy": 1.1126,
+        "projection": 0.0172,
+        "authority_write": 0.4766,
+        "authority_commit_close": 12.0986
+      }
+    },
+    {
+      "block": 28,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 44.3246,
+      "stages_ms": {
+        "object_fetch": 24.6315,
+        "scope_read": 0.2302,
+        "policy": 15.76,
+        "projection": 0.0288,
+        "authority_write": 1.1379,
+        "authority_commit_close": 2.5313
+      }
+    },
+    {
+      "block": 28,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.6552,
+      "stages_ms": {
+        "object_fetch": 1.0477,
+        "scope_read": 0.194,
+        "policy": 0.0012,
+        "projection": 0.0123,
+        "authority_write": 0.4007,
+        "authority_commit_close": 2.9959
+      }
+    },
+    {
+      "block": 29,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 16.3448,
+      "stages_ms": {
+        "object_fetch": 11.3178,
+        "scope_read": 0.2143,
+        "policy": 0.9305,
+        "projection": 0.0167,
+        "authority_write": 0.4484,
+        "authority_commit_close": 3.4133
+      }
+    },
+    {
+      "block": 29,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 3.2582,
+      "stages_ms": {
+        "object_fetch": 1.0337,
+        "scope_read": 0.2194,
+        "policy": 0.0013,
+        "projection": 0.014,
+        "authority_write": 0.5815,
+        "authority_commit_close": 1.4042
+      }
+    },
+    {
+      "block": 29,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 29.3771,
+      "stages_ms": {
+        "object_fetch": 25.7194,
+        "scope_read": 0.2659,
+        "policy": 0.0015,
+        "projection": 0.016,
+        "authority_write": 1.4657,
+        "authority_commit_close": 1.9047
+      }
+    },
+    {
+      "block": 29,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 5.2425,
+      "stages_ms": {
+        "object_fetch": 1.0818,
+        "scope_read": 0.2061,
+        "policy": 0.7463,
+        "projection": 0.0162,
+        "authority_write": 0.4579,
+        "authority_commit_close": 2.7301
+      }
+    },
+    {
+      "block": 30,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 31.3287,
+      "stages_ms": {
+        "object_fetch": 24.147,
+        "scope_read": 0.3087,
+        "policy": 0.0017,
+        "projection": 0.018,
+        "authority_write": 2.1012,
+        "authority_commit_close": 4.7468
+      }
+    },
+    {
+      "block": 30,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 20.3181,
+      "stages_ms": {
+        "object_fetch": 1.2269,
+        "scope_read": 0.2123,
+        "policy": 15.7225,
+        "projection": 0.0228,
+        "authority_write": 1.0556,
+        "authority_commit_close": 2.0557
+      }
+    },
+    {
+      "block": 30,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 28.8861,
+      "stages_ms": {
+        "object_fetch": 20.884,
+        "scope_read": 0.253,
+        "policy": 0.9288,
+        "projection": 0.0289,
+        "authority_write": 2.2575,
+        "authority_commit_close": 4.5297
+      }
+    },
+    {
+      "block": 30,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 19.2586,
+      "stages_ms": {
+        "object_fetch": 17.1147,
+        "scope_read": 0.2276,
+        "policy": 0.0013,
+        "projection": 0.0146,
+        "authority_write": 0.7506,
+        "authority_commit_close": 1.1464
+      }
+    },
+    {
+      "block": 31,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 7.7849,
+      "stages_ms": {
+        "object_fetch": 0.9562,
+        "scope_read": 0.1997,
+        "policy": 0.8691,
+        "projection": 0.0168,
+        "authority_write": 1.3376,
+        "authority_commit_close": 4.4017
+      }
+    },
+    {
+      "block": 31,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 2.6686,
+      "stages_ms": {
+        "object_fetch": 0.8086,
+        "scope_read": 0.1948,
+        "policy": 0.0013,
+        "projection": 0.0131,
+        "authority_write": 0.3852,
+        "authority_commit_close": 1.2623
+      }
+    },
+    {
+      "block": 31,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.4248,
+      "stages_ms": {
+        "object_fetch": 0.9067,
+        "scope_read": 0.2253,
+        "policy": 0.0013,
+        "projection": 0.0139,
+        "authority_write": 1.3395,
+        "authority_commit_close": 3.9344
+      }
+    },
+    {
+      "block": 31,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 3.4831,
+      "stages_ms": {
+        "object_fetch": 0.9609,
+        "scope_read": 0.2067,
+        "policy": 0.7356,
+        "projection": 0.0167,
+        "authority_write": 0.4444,
+        "authority_commit_close": 1.115
+      }
+    },
+    {
+      "block": 32,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 37.4219,
+      "stages_ms": {
+        "object_fetch": 27.3182,
+        "scope_read": 0.3637,
+        "policy": 0.0023,
+        "projection": 0.0234,
+        "authority_write": 5.6855,
+        "authority_commit_close": 4.0232
+      }
+    },
+    {
+      "block": 32,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 19.2096,
+      "stages_ms": {
+        "object_fetch": 1.0066,
+        "scope_read": 0.2026,
+        "policy": 14.0231,
+        "projection": 0.0209,
+        "authority_write": 1.4726,
+        "authority_commit_close": 2.4799
+      }
+    },
+    {
+      "block": 32,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 26.6988,
+      "stages_ms": {
+        "object_fetch": 0.9351,
+        "scope_read": 0.2342,
+        "policy": 19.5138,
+        "projection": 0.0297,
+        "authority_write": 1.7058,
+        "authority_commit_close": 4.2754
+      }
+    },
+    {
+      "block": 32,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 24.7607,
+      "stages_ms": {
+        "object_fetch": 20.1329,
+        "scope_read": 0.3551,
+        "policy": 0.0022,
+        "projection": 0.0209,
+        "authority_write": 1.0867,
+        "authority_commit_close": 3.1591
+      }
+    },
+    {
+      "block": 33,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 38.1124,
+      "stages_ms": {
+        "object_fetch": 19.1744,
+        "scope_read": 0.3649,
+        "policy": 14.3262,
+        "projection": 0.0216,
+        "authority_write": 1.1468,
+        "authority_commit_close": 3.0746
+      }
+    },
+    {
+      "block": 33,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 26.944,
+      "stages_ms": {
+        "object_fetch": 23.5941,
+        "scope_read": 0.2352,
+        "policy": 0.0017,
+        "projection": 0.0136,
+        "authority_write": 1.0152,
+        "authority_commit_close": 2.08
+      }
+    },
+    {
+      "block": 33,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.311,
+      "stages_ms": {
+        "object_fetch": 0.96,
+        "scope_read": 0.2052,
+        "policy": 0.0014,
+        "projection": 0.0136,
+        "authority_write": 0.3924,
+        "authority_commit_close": 2.7349
+      }
+    },
+    {
+      "block": 33,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 17.7028,
+      "stages_ms": {
+        "object_fetch": 0.7891,
+        "scope_read": 0.2173,
+        "policy": 12.2995,
+        "projection": 0.0184,
+        "authority_write": 1.7774,
+        "authority_commit_close": 2.5973
+      }
+    },
+    {
+      "block": 34,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 5.2476,
+      "stages_ms": {
+        "object_fetch": 0.8794,
+        "scope_read": 0.2224,
+        "policy": 0.0014,
+        "projection": 0.0137,
+        "authority_write": 0.5153,
+        "authority_commit_close": 3.612
+      }
+    },
+    {
+      "block": 34,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 30.8992,
+      "stages_ms": {
+        "object_fetch": 10.955,
+        "scope_read": 0.2204,
+        "policy": 15.6186,
+        "projection": 0.0243,
+        "authority_write": 1.0329,
+        "authority_commit_close": 3.0441
+      }
+    },
+    {
+      "block": 34,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 40.9085,
+      "stages_ms": {
+        "object_fetch": 19.4199,
+        "scope_read": 0.4246,
+        "policy": 16.2363,
+        "projection": 0.0391,
+        "authority_write": 1.6556,
+        "authority_commit_close": 3.1283
+      }
+    },
+    {
+      "block": 34,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.4984,
+      "stages_ms": {
+        "object_fetch": 1.1209,
+        "scope_read": 0.2125,
+        "policy": 0.0013,
+        "projection": 0.0139,
+        "authority_write": 0.7443,
+        "authority_commit_close": 1.4022
+      }
+    },
+    {
+      "block": 35,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 32.5723,
+      "stages_ms": {
+        "object_fetch": 0.8891,
+        "scope_read": 0.2067,
+        "policy": 25.6616,
+        "projection": 0.0291,
+        "authority_write": 1.8948,
+        "authority_commit_close": 3.8851
+      }
+    },
+    {
+      "block": 35,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.1172,
+      "stages_ms": {
+        "object_fetch": 1.0595,
+        "scope_read": 0.2088,
+        "policy": 0.0013,
+        "projection": 0.0137,
+        "authority_write": 0.9452,
+        "authority_commit_close": 1.8852
+      }
+    },
+    {
+      "block": 35,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 3.2771,
+      "stages_ms": {
+        "object_fetch": 1.0418,
+        "scope_read": 0.216,
+        "policy": 0.0014,
+        "projection": 0.0144,
+        "authority_write": 0.4134,
+        "authority_commit_close": 1.5864
+      }
+    },
+    {
+      "block": 35,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 31.8987,
+      "stages_ms": {
+        "object_fetch": 1.0915,
+        "scope_read": 0.2397,
+        "policy": 24.9222,
+        "projection": 0.0462,
+        "authority_write": 2.1841,
+        "authority_commit_close": 3.4107
+      }
+    },
+    {
+      "block": 36,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 21.3844,
+      "stages_ms": {
+        "object_fetch": 19.349,
+        "scope_read": 0.2432,
+        "policy": 0.0015,
+        "projection": 0.0147,
+        "authority_write": 0.7194,
+        "authority_commit_close": 1.0527
+      }
+    },
+    {
+      "block": 36,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 44.1929,
+      "stages_ms": {
+        "object_fetch": 23.9711,
+        "scope_read": 0.243,
+        "policy": 14.6672,
+        "projection": 0.0292,
+        "authority_write": 2.5789,
+        "authority_commit_close": 2.6994
+      }
+    },
+    {
+      "block": 36,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 5.1897,
+      "stages_ms": {
+        "object_fetch": 1.1136,
+        "scope_read": 0.2788,
+        "policy": 0.7276,
+        "projection": 0.0166,
+        "authority_write": 0.4768,
+        "authority_commit_close": 2.5728
+      }
+    },
+    {
+      "block": 36,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.9266,
+      "stages_ms": {
+        "object_fetch": 0.8591,
+        "scope_read": 0.2271,
+        "policy": 0.0014,
+        "projection": 0.0148,
+        "authority_write": 1.3226,
+        "authority_commit_close": 4.4984
+      }
+    },
+    {
+      "block": 37,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 3.5468,
+      "stages_ms": {
+        "object_fetch": 0.9275,
+        "scope_read": 0.2213,
+        "policy": 0.7261,
+        "projection": 0.0165,
+        "authority_write": 0.6618,
+        "authority_commit_close": 0.9899
+      }
+    },
+    {
+      "block": 37,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.6759,
+      "stages_ms": {
+        "object_fetch": 0.7681,
+        "scope_read": 0.2601,
+        "policy": 0.0014,
+        "projection": 0.0208,
+        "authority_write": 1.2919,
+        "authority_commit_close": 4.3299
+      }
+    },
+    {
+      "block": 37,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 22.5299,
+      "stages_ms": {
+        "object_fetch": 20.3713,
+        "scope_read": 0.3406,
+        "policy": 0.002,
+        "projection": 0.0204,
+        "authority_write": 0.6,
+        "authority_commit_close": 1.1848
+      }
+    },
+    {
+      "block": 37,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 6.0901,
+      "stages_ms": {
+        "object_fetch": 0.8962,
+        "scope_read": 0.2194,
+        "policy": 0.7611,
+        "projection": 0.0156,
+        "authority_write": 1.1371,
+        "authority_commit_close": 3.0571
+      }
+    },
+    {
+      "block": 38,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 3.7868,
+      "stages_ms": {
+        "object_fetch": 0.8183,
+        "scope_read": 0.2182,
+        "policy": 0.0015,
+        "projection": 0.0138,
+        "authority_write": 0.3954,
+        "authority_commit_close": 2.3365
+      }
+    },
+    {
+      "block": 38,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 23.4119,
+      "stages_ms": {
+        "object_fetch": 16.8085,
+        "scope_read": 0.216,
+        "policy": 0.7571,
+        "projection": 0.0164,
+        "authority_write": 1.6713,
+        "authority_commit_close": 3.9384
+      }
+    },
+    {
+      "block": 38,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 3.3572,
+      "stages_ms": {
+        "object_fetch": 0.8666,
+        "scope_read": 0.2336,
+        "policy": 0.8554,
+        "projection": 0.0276,
+        "authority_write": 0.4757,
+        "authority_commit_close": 0.8947
+      }
+    },
+    {
+      "block": 38,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 29.6183,
+      "stages_ms": {
+        "object_fetch": 25.7437,
+        "scope_read": 0.2612,
+        "policy": 0.0013,
+        "projection": 0.0138,
+        "authority_write": 1.1635,
+        "authority_commit_close": 2.431
+      }
+    },
+    {
+      "block": 39,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 5.0608,
+      "stages_ms": {
+        "object_fetch": 1.062,
+        "scope_read": 0.369,
+        "policy": 0.8162,
+        "projection": 0.0161,
+        "authority_write": 0.5986,
+        "authority_commit_close": 2.1905
+      }
+    },
+    {
+      "block": 39,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.877,
+      "stages_ms": {
+        "object_fetch": 0.8586,
+        "scope_read": 0.2247,
+        "policy": 0.0014,
+        "projection": 0.0144,
+        "authority_write": 1.0705,
+        "authority_commit_close": 1.7037
+      }
+    },
+    {
+      "block": 39,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.2461,
+      "stages_ms": {
+        "object_fetch": 0.8439,
+        "scope_read": 0.2131,
+        "policy": 0.0012,
+        "projection": 0.0133,
+        "authority_write": 0.4303,
+        "authority_commit_close": 2.7412
+      }
+    },
+    {
+      "block": 39,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 5.1975,
+      "stages_ms": {
+        "object_fetch": 0.8128,
+        "scope_read": 0.2169,
+        "policy": 0.7086,
+        "projection": 0.0159,
+        "authority_write": 1.2147,
+        "authority_commit_close": 2.225
+      }
+    },
+    {
+      "block": 40,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 5.6791,
+      "stages_ms": {
+        "object_fetch": 1.071,
+        "scope_read": 0.2084,
+        "policy": 0.0016,
+        "projection": 0.0137,
+        "authority_write": 0.4039,
+        "authority_commit_close": 3.9769
+      }
+    },
+    {
+      "block": 40,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 19.4655,
+      "stages_ms": {
+        "object_fetch": 14.7295,
+        "scope_read": 0.2969,
+        "policy": 0.8602,
+        "projection": 0.0178,
+        "authority_write": 1.7679,
+        "authority_commit_close": 1.7898
+      }
+    },
+    {
+      "block": 40,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 6.022,
+      "stages_ms": {
+        "object_fetch": 0.8497,
+        "scope_read": 0.2147,
+        "policy": 0.6654,
+        "projection": 0.0159,
+        "authority_write": 0.4952,
+        "authority_commit_close": 3.7774
+      }
+    },
+    {
+      "block": 40,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 3.7788,
+      "stages_ms": {
+        "object_fetch": 0.8511,
+        "scope_read": 0.2189,
+        "policy": 0.0048,
+        "projection": 0.0142,
+        "authority_write": 0.6975,
+        "authority_commit_close": 1.9891
+      }
+    },
+    {
+      "block": 41,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 5.6584,
+      "stages_ms": {
+        "object_fetch": 0.9767,
+        "scope_read": 0.2025,
+        "policy": 0.8382,
+        "projection": 0.0164,
+        "authority_write": 0.4513,
+        "authority_commit_close": 3.1692
+      }
+    },
+    {
+      "block": 41,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.3564,
+      "stages_ms": {
+        "object_fetch": 1.0245,
+        "scope_read": 0.2005,
+        "policy": 0.0013,
+        "projection": 0.0138,
+        "authority_write": 0.7675,
+        "authority_commit_close": 2.3455
+      }
+    },
+    {
+      "block": 41,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 29.3203,
+      "stages_ms": {
+        "object_fetch": 25.6085,
+        "scope_read": 0.2711,
+        "policy": 0.0014,
+        "projection": 0.0152,
+        "authority_write": 0.4657,
+        "authority_commit_close": 2.9548
+      }
+    },
+    {
+      "block": 41,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 5.3213,
+      "stages_ms": {
+        "object_fetch": 1.0053,
+        "scope_read": 0.2078,
+        "policy": 0.7792,
+        "projection": 0.0171,
+        "authority_write": 0.7301,
+        "authority_commit_close": 2.5783
+      }
+    },
+    {
+      "block": 42,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 5.917,
+      "stages_ms": {
+        "object_fetch": 0.9111,
+        "scope_read": 0.2232,
+        "policy": 0.0013,
+        "projection": 0.014,
+        "authority_write": 0.5615,
+        "authority_commit_close": 4.1987
+      }
+    },
+    {
+      "block": 42,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 5.7252,
+      "stages_ms": {
+        "object_fetch": 0.9462,
+        "scope_read": 0.216,
+        "policy": 0.7265,
+        "projection": 0.0165,
+        "authority_write": 0.9844,
+        "authority_commit_close": 2.8313
+      }
+    },
+    {
+      "block": 42,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.7885,
+      "stages_ms": {
+        "object_fetch": 0.866,
+        "scope_read": 0.2191,
+        "policy": 0.657,
+        "projection": 0.0159,
+        "authority_write": 0.4412,
+        "authority_commit_close": 2.5814
+      }
+    },
+    {
+      "block": 42,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 30.7647,
+      "stages_ms": {
+        "object_fetch": 26.6614,
+        "scope_read": 0.3901,
+        "policy": 0.0025,
+        "projection": 0.0248,
+        "authority_write": 1.8075,
+        "authority_commit_close": 1.8735
+      }
+    },
+    {
+      "block": 43,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 25.3241,
+      "stages_ms": {
+        "object_fetch": 1.0955,
+        "scope_read": 0.2236,
+        "policy": 17.9328,
+        "projection": 0.0473,
+        "authority_write": 2.008,
+        "authority_commit_close": 4.0125
+      }
+    },
+    {
+      "block": 43,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.6021,
+      "stages_ms": {
+        "object_fetch": 0.9692,
+        "scope_read": 0.2168,
+        "policy": 0.0016,
+        "projection": 0.0169,
+        "authority_write": 0.6953,
+        "authority_commit_close": 1.6982
+      }
+    },
+    {
+      "block": 43,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.3792,
+      "stages_ms": {
+        "object_fetch": 0.9562,
+        "scope_read": 0.212,
+        "policy": 0.0012,
+        "projection": 0.0139,
+        "authority_write": 1.7079,
+        "authority_commit_close": 3.4843
+      }
+    },
+    {
+      "block": 43,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 17.7334,
+      "stages_ms": {
+        "object_fetch": 1.018,
+        "scope_read": 0.2208,
+        "policy": 14.5117,
+        "projection": 0.0181,
+        "authority_write": 0.5581,
+        "authority_commit_close": 1.4029
+      }
+    },
+    {
+      "block": 44,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 6.8231,
+      "stages_ms": {
+        "object_fetch": 0.9659,
+        "scope_read": 0.2024,
+        "policy": 0.0013,
+        "projection": 0.0141,
+        "authority_write": 1.8119,
+        "authority_commit_close": 3.8235
+      }
+    },
+    {
+      "block": 44,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 3.7509,
+      "stages_ms": {
+        "object_fetch": 1.0048,
+        "scope_read": 0.2176,
+        "policy": 0.7411,
+        "projection": 0.0157,
+        "authority_write": 0.6534,
+        "authority_commit_close": 1.1141
+      }
+    },
+    {
+      "block": 44,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 37.3118,
+      "stages_ms": {
+        "object_fetch": 15.4757,
+        "scope_read": 0.2764,
+        "policy": 15.065,
+        "projection": 0.0226,
+        "authority_write": 2.0268,
+        "authority_commit_close": 4.4411
+      }
+    },
+    {
+      "block": 44,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 20.9785,
+      "stages_ms": {
+        "object_fetch": 17.9612,
+        "scope_read": 0.2519,
+        "policy": 0.0017,
+        "projection": 0.0159,
+        "authority_write": 0.4771,
+        "authority_commit_close": 2.2669
+      }
+    },
+    {
+      "block": 45,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 7.0001,
+      "stages_ms": {
+        "object_fetch": 1.0102,
+        "scope_read": 0.2146,
+        "policy": 0.7749,
+        "projection": 0.0182,
+        "authority_write": 1.75,
+        "authority_commit_close": 3.2283
+      }
+    },
+    {
+      "block": 45,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 3.1662,
+      "stages_ms": {
+        "object_fetch": 0.8768,
+        "scope_read": 0.2266,
+        "policy": 0.0014,
+        "projection": 0.0156,
+        "authority_write": 0.5474,
+        "authority_commit_close": 1.495
+      }
+    },
+    {
+      "block": 45,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 6.1621,
+      "stages_ms": {
+        "object_fetch": 0.938,
+        "scope_read": 0.2483,
+        "policy": 0.0013,
+        "projection": 0.0143,
+        "authority_write": 1.5794,
+        "authority_commit_close": 3.3776
+      }
+    },
+    {
+      "block": 45,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 22.5915,
+      "stages_ms": {
+        "object_fetch": 0.8389,
+        "scope_read": 0.2603,
+        "policy": 19.0324,
+        "projection": 0.0236,
+        "authority_write": 0.6985,
+        "authority_commit_close": 1.7339
+      }
+    },
+    {
+      "block": 46,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 31.2082,
+      "stages_ms": {
+        "object_fetch": 23.7262,
+        "scope_read": 0.4646,
+        "policy": 0.0027,
+        "projection": 0.0292,
+        "authority_write": 2.3847,
+        "authority_commit_close": 4.5956
+      }
+    },
+    {
+      "block": 46,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 19.3556,
+      "stages_ms": {
+        "object_fetch": 1.1745,
+        "scope_read": 0.2043,
+        "policy": 15.0826,
+        "projection": 0.0258,
+        "authority_write": 0.7228,
+        "authority_commit_close": 2.1416
+      }
+    },
+    {
+      "block": 46,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 42.7853,
+      "stages_ms": {
+        "object_fetch": 22.1082,
+        "scope_read": 0.2245,
+        "policy": 15.3443,
+        "projection": 0.0209,
+        "authority_write": 1.9661,
+        "authority_commit_close": 3.1172
+      }
+    },
+    {
+      "block": 46,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 22.0078,
+      "stages_ms": {
+        "object_fetch": 19.5251,
+        "scope_read": 0.4069,
+        "policy": 0.0026,
+        "projection": 0.0296,
+        "authority_write": 0.842,
+        "authority_commit_close": 1.1966
+      }
+    },
+    {
+      "block": 47,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 45.5898,
+      "stages_ms": {
+        "object_fetch": 23.0115,
+        "scope_read": 0.282,
+        "policy": 15.3838,
+        "projection": 0.0192,
+        "authority_write": 1.9374,
+        "authority_commit_close": 4.9515
+      }
+    },
+    {
+      "block": 47,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 20.2383,
+      "stages_ms": {
+        "object_fetch": 18.3043,
+        "scope_read": 0.2168,
+        "policy": 0.0013,
+        "projection": 0.015,
+        "authority_write": 0.5313,
+        "authority_commit_close": 1.1655
+      }
+    },
+    {
+      "block": 47,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 31.0006,
+      "stages_ms": {
+        "object_fetch": 24.5848,
+        "scope_read": 0.3745,
+        "policy": 0.0021,
+        "projection": 0.0232,
+        "authority_write": 1.9924,
+        "authority_commit_close": 4.0187
+      }
+    },
+    {
+      "block": 47,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 34.6661,
+      "stages_ms": {
+        "object_fetch": 16.8943,
+        "scope_read": 0.32,
+        "policy": 15.0913,
+        "projection": 0.0202,
+        "authority_write": 0.6822,
+        "authority_commit_close": 1.6531
+      }
+    },
+    {
+      "block": 48,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 26.8739,
+      "stages_ms": {
+        "object_fetch": 22.628,
+        "scope_read": 0.2548,
+        "policy": 0.0014,
+        "projection": 0.014,
+        "authority_write": 2.0531,
+        "authority_commit_close": 1.9187
+      }
+    },
+    {
+      "block": 48,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 20.6386,
+      "stages_ms": {
+        "object_fetch": 0.9403,
+        "scope_read": 0.2018,
+        "policy": 17.7767,
+        "projection": 0.0264,
+        "authority_write": 0.6639,
+        "authority_commit_close": 1.0251
+      }
+    },
+    {
+      "block": 48,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 31.5399,
+      "stages_ms": {
+        "object_fetch": 1.0574,
+        "scope_read": 0.2038,
+        "policy": 23.4867,
+        "projection": 0.0304,
+        "authority_write": 2.1661,
+        "authority_commit_close": 4.5907
+      }
+    },
+    {
+      "block": 48,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 20.918,
+      "stages_ms": {
+        "object_fetch": 18.2739,
+        "scope_read": 0.2667,
+        "policy": 0.0017,
+        "projection": 0.0165,
+        "authority_write": 0.746,
+        "authority_commit_close": 1.6093
+      }
+    },
+    {
+      "block": 49,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 27.088,
+      "stages_ms": {
+        "object_fetch": 1.3621,
+        "scope_read": 0.2434,
+        "policy": 21.2425,
+        "projection": 0.0296,
+        "authority_write": 1.795,
+        "authority_commit_close": 2.4106
+      }
+    },
+    {
+      "block": 49,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.4408,
+      "stages_ms": {
+        "object_fetch": 1.0731,
+        "scope_read": 0.2038,
+        "policy": 0.0012,
+        "projection": 0.0131,
+        "authority_write": 0.3901,
+        "authority_commit_close": 2.7554
+      }
+    },
+    {
+      "block": 49,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 5.1578,
+      "stages_ms": {
+        "object_fetch": 1.1601,
+        "scope_read": 0.2112,
+        "policy": 0.0013,
+        "projection": 0.0144,
+        "authority_write": 1.4111,
+        "authority_commit_close": 2.3554
+      }
+    },
+    {
+      "block": 49,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 31.5713,
+      "stages_ms": {
+        "object_fetch": 12.9278,
+        "scope_read": 0.2168,
+        "policy": 14.9055,
+        "projection": 0.0222,
+        "authority_write": 1.2009,
+        "authority_commit_close": 2.2942
+      }
+    },
+    {
+      "block": 50,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 30.3044,
+      "stages_ms": {
+        "object_fetch": 23.8769,
+        "scope_read": 0.349,
+        "policy": 0.0015,
+        "projection": 0.0158,
+        "authority_write": 1.2542,
+        "authority_commit_close": 4.8034
+      }
+    },
+    {
+      "block": 50,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 21.2918,
+      "stages_ms": {
+        "object_fetch": 17.6717,
+        "scope_read": 0.3273,
+        "policy": 0.9661,
+        "projection": 0.0185,
+        "authority_write": 0.6549,
+        "authority_commit_close": 1.6482
+      }
+    },
+    {
+      "block": 50,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 5.5055,
+      "stages_ms": {
+        "object_fetch": 1.167,
+        "scope_read": 0.2158,
+        "policy": 0.797,
+        "projection": 0.0175,
+        "authority_write": 1.3815,
+        "authority_commit_close": 1.9226
+      }
+    },
+    {
+      "block": 50,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 28.9547,
+      "stages_ms": {
+        "object_fetch": 25.6879,
+        "scope_read": 0.2715,
+        "policy": 0.0016,
+        "projection": 0.0165,
+        "authority_write": 1.1107,
+        "authority_commit_close": 1.8625
+      }
+    },
+    {
+      "block": 51,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 27.3326,
+      "stages_ms": {
+        "object_fetch": 22.3618,
+        "scope_read": 0.335,
+        "policy": 0.8973,
+        "projection": 0.018,
+        "authority_write": 1.0576,
+        "authority_commit_close": 2.6587
+      }
+    },
+    {
+      "block": 51,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 21.705,
+      "stages_ms": {
+        "object_fetch": 18.8137,
+        "scope_read": 0.2178,
+        "policy": 0.0015,
+        "projection": 0.0141,
+        "authority_write": 0.9651,
+        "authority_commit_close": 1.6877
+      }
+    },
+    {
+      "block": 51,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 28.3931,
+      "stages_ms": {
+        "object_fetch": 23.6378,
+        "scope_read": 0.3574,
+        "policy": 0.0017,
+        "projection": 0.0206,
+        "authority_write": 1.0748,
+        "authority_commit_close": 3.297
+      }
+    },
+    {
+      "block": 51,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 22.1984,
+      "stages_ms": {
+        "object_fetch": 18.8844,
+        "scope_read": 0.2953,
+        "policy": 0.8576,
+        "projection": 0.0175,
+        "authority_write": 1.1896,
+        "authority_commit_close": 0.95
+      }
+    },
+    {
+      "block": 52,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 30.0371,
+      "stages_ms": {
+        "object_fetch": 24.6122,
+        "scope_read": 0.53,
+        "policy": 0.003,
+        "projection": 0.0352,
+        "authority_write": 2.0628,
+        "authority_commit_close": 2.7894
+      }
+    },
+    {
+      "block": 52,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.5068,
+      "stages_ms": {
+        "object_fetch": 0.9551,
+        "scope_read": 0.3034,
+        "policy": 0.7652,
+        "projection": 0.0167,
+        "authority_write": 0.5256,
+        "authority_commit_close": 1.9369
+      }
+    },
+    {
+      "block": 52,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 28.3357,
+      "stages_ms": {
+        "object_fetch": 0.8834,
+        "scope_read": 0.2521,
+        "policy": 21.8849,
+        "projection": 0.0296,
+        "authority_write": 2.1158,
+        "authority_commit_close": 3.1649
+      }
+    },
+    {
+      "block": 52,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 20.9852,
+      "stages_ms": {
+        "object_fetch": 18.0565,
+        "scope_read": 0.2766,
+        "policy": 0.0016,
+        "projection": 0.0174,
+        "authority_write": 0.5163,
+        "authority_commit_close": 2.1128
+      }
+    },
+    {
+      "block": 53,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 5.3402,
+      "stages_ms": {
+        "object_fetch": 0.9156,
+        "scope_read": 0.2024,
+        "policy": 0.7353,
+        "projection": 0.0155,
+        "authority_write": 1.1815,
+        "authority_commit_close": 2.2863
+      }
+    },
+    {
+      "block": 53,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 29.5189,
+      "stages_ms": {
+        "object_fetch": 26.0294,
+        "scope_read": 0.2549,
+        "policy": 0.0016,
+        "projection": 0.0206,
+        "authority_write": 1.0148,
+        "authority_commit_close": 2.1939
+      }
+    },
+    {
+      "block": 53,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 26.3203,
+      "stages_ms": {
+        "object_fetch": 23.2598,
+        "scope_read": 0.2815,
+        "policy": 0.0016,
+        "projection": 0.0166,
+        "authority_write": 1.1073,
+        "authority_commit_close": 1.6492
+      }
+    },
+    {
+      "block": 53,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 25.7653,
+      "stages_ms": {
+        "object_fetch": 1.0564,
+        "scope_read": 0.2826,
+        "policy": 20.1704,
+        "projection": 0.031,
+        "authority_write": 0.8019,
+        "authority_commit_close": 3.4186
+      }
+    },
+    {
+      "block": 54,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 5.1956,
+      "stages_ms": {
+        "object_fetch": 1.2583,
+        "scope_read": 0.1985,
+        "policy": 0.0014,
+        "projection": 0.0126,
+        "authority_write": 1.0703,
+        "authority_commit_close": 2.6509
+      }
+    },
+    {
+      "block": 54,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 43.0486,
+      "stages_ms": {
+        "object_fetch": 25.1629,
+        "scope_read": 0.4733,
+        "policy": 14.6769,
+        "projection": 0.0337,
+        "authority_write": 0.5779,
+        "authority_commit_close": 2.114
+      }
+    },
+    {
+      "block": 54,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 28.0234,
+      "stages_ms": {
+        "object_fetch": 22.1929,
+        "scope_read": 0.3728,
+        "policy": 0.9581,
+        "projection": 0.0194,
+        "authority_write": 1.6789,
+        "authority_commit_close": 2.795
+      }
+    },
+    {
+      "block": 54,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.0283,
+      "stages_ms": {
+        "object_fetch": 1.1901,
+        "scope_read": 0.241,
+        "policy": 0.0016,
+        "projection": 0.0161,
+        "authority_write": 0.6077,
+        "authority_commit_close": 1.967
+      }
+    },
+    {
+      "block": 55,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 28.725,
+      "stages_ms": {
+        "object_fetch": 1.0144,
+        "scope_read": 0.2224,
+        "policy": 22.9966,
+        "projection": 0.0264,
+        "authority_write": 1.2287,
+        "authority_commit_close": 3.2316
+      }
+    },
+    {
+      "block": 55,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.0055,
+      "stages_ms": {
+        "object_fetch": 1.2588,
+        "scope_read": 0.2232,
+        "policy": 0.0012,
+        "projection": 0.0141,
+        "authority_write": 0.483,
+        "authority_commit_close": 2.021
+      }
+    },
+    {
+      "block": 55,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 5.5942,
+      "stages_ms": {
+        "object_fetch": 1.0269,
+        "scope_read": 0.2244,
+        "policy": 0.0014,
+        "projection": 0.0148,
+        "authority_write": 1.1523,
+        "authority_commit_close": 3.1705
+      }
+    },
+    {
+      "block": 55,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 16.0692,
+      "stages_ms": {
+        "object_fetch": 11.0692,
+        "scope_read": 0.2951,
+        "policy": 0.8818,
+        "projection": 0.019,
+        "authority_write": 1.1745,
+        "authority_commit_close": 2.6249
+      }
+    },
+    {
+      "block": 56,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.2755,
+      "stages_ms": {
+        "object_fetch": 1.0566,
+        "scope_read": 0.2137,
+        "policy": 0.0012,
+        "projection": 0.0141,
+        "authority_write": 0.9047,
+        "authority_commit_close": 2.0811
+      }
+    },
+    {
+      "block": 56,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 55.3724,
+      "stages_ms": {
+        "object_fetch": 24.1408,
+        "scope_read": 0.2413,
+        "policy": 16.5295,
+        "projection": 0.0387,
+        "authority_write": 1.0398,
+        "authority_commit_close": 13.3734
+      }
+    },
+    {
+      "block": 56,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 6.3869,
+      "stages_ms": {
+        "object_fetch": 1.5534,
+        "scope_read": 0.2097,
+        "policy": 0.8082,
+        "projection": 0.0173,
+        "authority_write": 0.9062,
+        "authority_commit_close": 2.888
+      }
+    },
+    {
+      "block": 56,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.9797,
+      "stages_ms": {
+        "object_fetch": 1.2077,
+        "scope_read": 0.2276,
+        "policy": 0.0015,
+        "projection": 0.0143,
+        "authority_write": 0.4398,
+        "authority_commit_close": 3.084
+      }
+    },
+    {
+      "block": 57,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.955,
+      "stages_ms": {
+        "object_fetch": 1.0264,
+        "scope_read": 0.2117,
+        "policy": 0.9306,
+        "projection": 0.0173,
+        "authority_write": 1.0626,
+        "authority_commit_close": 1.7019
+      }
+    },
+    {
+      "block": 57,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.022,
+      "stages_ms": {
+        "object_fetch": 1.1287,
+        "scope_read": 0.2095,
+        "policy": 0.0013,
+        "projection": 0.0135,
+        "authority_write": 0.4997,
+        "authority_commit_close": 4.1652
+      }
+    },
+    {
+      "block": 57,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 15.7309,
+      "stages_ms": {
+        "object_fetch": 11.6946,
+        "scope_read": 0.3025,
+        "policy": 0.0014,
+        "projection": 0.0402,
+        "authority_write": 1.6837,
+        "authority_commit_close": 2.0051
+      }
+    },
+    {
+      "block": 57,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 6.9914,
+      "stages_ms": {
+        "object_fetch": 1.2258,
+        "scope_read": 0.2284,
+        "policy": 0.8881,
+        "projection": 0.019,
+        "authority_write": 0.5574,
+        "authority_commit_close": 4.0664
+      }
+    },
+    {
+      "block": 58,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 5.079,
+      "stages_ms": {
+        "object_fetch": 1.1658,
+        "scope_read": 0.2353,
+        "policy": 0.0013,
+        "projection": 0.0146,
+        "authority_write": 0.9432,
+        "authority_commit_close": 2.7128
+      }
+    },
+    {
+      "block": 58,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 31.6449,
+      "stages_ms": {
+        "object_fetch": 26.4015,
+        "scope_read": 0.334,
+        "policy": 0.9546,
+        "projection": 0.0209,
+        "authority_write": 1.306,
+        "authority_commit_close": 2.6226
+      }
+    },
+    {
+      "block": 58,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 40.9451,
+      "stages_ms": {
+        "object_fetch": 20.7765,
+        "scope_read": 0.2647,
+        "policy": 14.5136,
+        "projection": 0.0294,
+        "authority_write": 2.3162,
+        "authority_commit_close": 3.039
+      }
+    },
+    {
+      "block": 58,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 21.6292,
+      "stages_ms": {
+        "object_fetch": 19.7069,
+        "scope_read": 0.2513,
+        "policy": 0.0014,
+        "projection": 0.015,
+        "authority_write": 0.5552,
+        "authority_commit_close": 1.0951
+      }
+    },
+    {
+      "block": 59,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 31.865,
+      "stages_ms": {
+        "object_fetch": 23.414,
+        "scope_read": 0.3152,
+        "policy": 1.1237,
+        "projection": 0.0262,
+        "authority_write": 2.2748,
+        "authority_commit_close": 4.7069
+      }
+    },
+    {
+      "block": 59,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 2.7635,
+      "stages_ms": {
+        "object_fetch": 0.9262,
+        "scope_read": 0.1998,
+        "policy": 0.0014,
+        "projection": 0.0139,
+        "authority_write": 0.5146,
+        "authority_commit_close": 1.1041
+      }
+    },
+    {
+      "block": 59,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 30.7988,
+      "stages_ms": {
+        "object_fetch": 24.7996,
+        "scope_read": 0.281,
+        "policy": 0.0016,
+        "projection": 0.0184,
+        "authority_write": 1.3912,
+        "authority_commit_close": 4.3026
+      }
+    },
+    {
+      "block": 59,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 20.3437,
+      "stages_ms": {
+        "object_fetch": 1.0297,
+        "scope_read": 0.2417,
+        "policy": 17.1755,
+        "projection": 0.0206,
+        "authority_write": 0.6557,
+        "authority_commit_close": 1.2162
+      }
+    },
+    {
+      "block": 60,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.6386,
+      "stages_ms": {
+        "object_fetch": 1.0576,
+        "scope_read": 0.2388,
+        "policy": 0.0014,
+        "projection": 0.0991,
+        "authority_write": 1.3693,
+        "authority_commit_close": 1.8692
+      }
+    },
+    {
+      "block": 60,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.68,
+      "stages_ms": {
+        "object_fetch": 0.9153,
+        "scope_read": 0.23,
+        "policy": 0.6843,
+        "projection": 0.0157,
+        "authority_write": 0.4485,
+        "authority_commit_close": 2.3827
+      }
+    },
+    {
+      "block": 60,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 22.6451,
+      "stages_ms": {
+        "object_fetch": 17.5163,
+        "scope_read": 0.2593,
+        "policy": 0.7452,
+        "projection": 0.0178,
+        "authority_write": 1.0284,
+        "authority_commit_close": 3.0745
+      }
+    },
+    {
+      "block": 60,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 22.0094,
+      "stages_ms": {
+        "object_fetch": 18.3743,
+        "scope_read": 0.2464,
+        "policy": 0.0016,
+        "projection": 0.0152,
+        "authority_write": 0.5632,
+        "authority_commit_close": 2.8047
+      }
+    },
+    {
+      "block": 61,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 26.7318,
+      "stages_ms": {
+        "object_fetch": 1.0965,
+        "scope_read": 0.2074,
+        "policy": 21.6457,
+        "projection": 0.0245,
+        "authority_write": 1.7684,
+        "authority_commit_close": 1.9845
+      }
+    },
+    {
+      "block": 61,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 23.6956,
+      "stages_ms": {
+        "object_fetch": 20.5256,
+        "scope_read": 0.2493,
+        "policy": 0.0017,
+        "projection": 0.0153,
+        "authority_write": 0.4675,
+        "authority_commit_close": 2.4317
+      }
+    },
+    {
+      "block": 61,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 26.8241,
+      "stages_ms": {
+        "object_fetch": 22.0724,
+        "scope_read": 0.3927,
+        "policy": 0.0024,
+        "projection": 0.0258,
+        "authority_write": 2.1989,
+        "authority_commit_close": 2.1272
+      }
+    },
+    {
+      "block": 61,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 20.1523,
+      "stages_ms": {
+        "object_fetch": 1.0786,
+        "scope_read": 0.2299,
+        "policy": 14.8466,
+        "projection": 0.0223,
+        "authority_write": 0.5889,
+        "authority_commit_close": 3.3811
+      }
+    },
+    {
+      "block": 62,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.2904,
+      "stages_ms": {
+        "object_fetch": 0.9973,
+        "scope_read": 0.2314,
+        "policy": 0.0012,
+        "projection": 0.0134,
+        "authority_write": 1.2546,
+        "authority_commit_close": 3.7886
+      }
+    },
+    {
+      "block": 62,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 4.6542,
+      "stages_ms": {
+        "object_fetch": 0.9531,
+        "scope_read": 0.2298,
+        "policy": 0.874,
+        "projection": 0.015,
+        "authority_write": 0.4641,
+        "authority_commit_close": 2.1149
+      }
+    },
+    {
+      "block": 62,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.758,
+      "stages_ms": {
+        "object_fetch": 0.9521,
+        "scope_read": 0.2041,
+        "policy": 0.687,
+        "projection": 0.0152,
+        "authority_write": 1.2399,
+        "authority_commit_close": 1.6563
+      }
+    },
+    {
+      "block": 62,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.1178,
+      "stages_ms": {
+        "object_fetch": 1.062,
+        "scope_read": 0.2653,
+        "policy": 0.0014,
+        "projection": 0.0309,
+        "authority_write": 0.5923,
+        "authority_commit_close": 2.1626
+      }
+    },
+    {
+      "block": 63,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 45.5706,
+      "stages_ms": {
+        "object_fetch": 24.3631,
+        "scope_read": 0.2345,
+        "policy": 15.944,
+        "projection": 0.0256,
+        "authority_write": 2.0923,
+        "authority_commit_close": 2.9071
+      }
+    },
+    {
+      "block": 63,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.2331,
+      "stages_ms": {
+        "object_fetch": 0.9543,
+        "scope_read": 0.2182,
+        "policy": 0.0014,
+        "projection": 0.0131,
+        "authority_write": 0.5767,
+        "authority_commit_close": 2.466
+      }
+    },
+    {
+      "block": 63,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.5363,
+      "stages_ms": {
+        "object_fetch": 0.9314,
+        "scope_read": 0.2315,
+        "policy": 0.0013,
+        "projection": 0.0151,
+        "authority_write": 0.7251,
+        "authority_commit_close": 2.6284
+      }
+    },
+    {
+      "block": 63,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 33.0809,
+      "stages_ms": {
+        "object_fetch": 15.1573,
+        "scope_read": 0.2363,
+        "policy": 14.4362,
+        "projection": 0.0354,
+        "authority_write": 0.6545,
+        "authority_commit_close": 2.5571
+      }
+    },
+    {
+      "block": 64,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.4946,
+      "stages_ms": {
+        "object_fetch": 1.1962,
+        "scope_read": 0.2199,
+        "policy": 0.0013,
+        "projection": 0.0138,
+        "authority_write": 0.6668,
+        "authority_commit_close": 1.3932
+      }
+    },
+    {
+      "block": 64,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 5.1646,
+      "stages_ms": {
+        "object_fetch": 1.062,
+        "scope_read": 0.2062,
+        "policy": 0.716,
+        "projection": 0.0164,
+        "authority_write": 1.3821,
+        "authority_commit_close": 1.7783
+      }
+    },
+    {
+      "block": 64,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 28.3762,
+      "stages_ms": {
+        "object_fetch": 21.9118,
+        "scope_read": 0.3583,
+        "policy": 1.1888,
+        "projection": 0.0269,
+        "authority_write": 1.7957,
+        "authority_commit_close": 3.0898
+      }
+    },
+    {
+      "block": 64,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 5.1658,
+      "stages_ms": {
+        "object_fetch": 1.1626,
+        "scope_read": 0.2209,
+        "policy": 0.0012,
+        "projection": 0.0143,
+        "authority_write": 0.4313,
+        "authority_commit_close": 3.3238
+      }
+    },
+    {
+      "block": 65,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.7219,
+      "stages_ms": {
+        "object_fetch": 0.8358,
+        "scope_read": 0.217,
+        "policy": 0.714,
+        "projection": 0.0166,
+        "authority_write": 0.9647,
+        "authority_commit_close": 1.9699
+      }
+    },
+    {
+      "block": 65,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 29.0496,
+      "stages_ms": {
+        "object_fetch": 25.3811,
+        "scope_read": 0.2651,
+        "policy": 0.0012,
+        "projection": 0.0146,
+        "authority_write": 0.4918,
+        "authority_commit_close": 2.8922
+      }
+    },
+    {
+      "block": 65,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.1427,
+      "stages_ms": {
+        "object_fetch": 0.9326,
+        "scope_read": 0.2021,
+        "policy": 0.0011,
+        "projection": 0.0133,
+        "authority_write": 1.0995,
+        "authority_commit_close": 1.8906
+      }
+    },
+    {
+      "block": 65,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 5.6647,
+      "stages_ms": {
+        "object_fetch": 0.9336,
+        "scope_read": 0.2091,
+        "policy": 0.7788,
+        "projection": 0.0167,
+        "authority_write": 0.4478,
+        "authority_commit_close": 3.2751
+      }
+    },
+    {
+      "block": 66,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.0384,
+      "stages_ms": {
+        "object_fetch": 0.8893,
+        "scope_read": 0.3189,
+        "policy": 0.0015,
+        "projection": 0.0172,
+        "authority_write": 1.2179,
+        "authority_commit_close": 3.5903
+      }
+    },
+    {
+      "block": 66,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 38.1136,
+      "stages_ms": {
+        "object_fetch": 17.2425,
+        "scope_read": 0.2632,
+        "policy": 15.8496,
+        "projection": 0.0288,
+        "authority_write": 1.4489,
+        "authority_commit_close": 3.2754
+      }
+    },
+    {
+      "block": 66,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.7622,
+      "stages_ms": {
+        "object_fetch": 0.8949,
+        "scope_read": 0.2433,
+        "policy": 0.7419,
+        "projection": 0.0179,
+        "authority_write": 0.9962,
+        "authority_commit_close": 1.8643
+      }
+    },
+    {
+      "block": 66,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.6645,
+      "stages_ms": {
+        "object_fetch": 1.0976,
+        "scope_read": 0.246,
+        "policy": 0.0014,
+        "projection": 0.0153,
+        "authority_write": 0.4399,
+        "authority_commit_close": 2.8605
+      }
+    },
+    {
+      "block": 67,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 21.2006,
+      "stages_ms": {
+        "object_fetch": 16.4619,
+        "scope_read": 0.2225,
+        "policy": 0.8044,
+        "projection": 0.0166,
+        "authority_write": 1.2098,
+        "authority_commit_close": 2.4816
+      }
+    },
+    {
+      "block": 67,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.611,
+      "stages_ms": {
+        "object_fetch": 0.9265,
+        "scope_read": 0.1999,
+        "policy": 0.0014,
+        "projection": 0.0132,
+        "authority_write": 0.3899,
+        "authority_commit_close": 3.0765
+      }
+    },
+    {
+      "block": 67,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 14.6564,
+      "stages_ms": {
+        "object_fetch": 10.9179,
+        "scope_read": 0.2311,
+        "policy": 0.0014,
+        "projection": 0.0147,
+        "authority_write": 1.344,
+        "authority_commit_close": 2.144
+      }
+    },
+    {
+      "block": 67,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 5.1884,
+      "stages_ms": {
+        "object_fetch": 0.8696,
+        "scope_read": 0.2327,
+        "policy": 0.7535,
+        "projection": 0.0172,
+        "authority_write": 0.4234,
+        "authority_commit_close": 2.8793
+      }
+    },
+    {
+      "block": 68,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 29.9037,
+      "stages_ms": {
+        "object_fetch": 26.3691,
+        "scope_read": 0.4297,
+        "policy": 0.0027,
+        "projection": 0.0259,
+        "authority_write": 1.2441,
+        "authority_commit_close": 1.824
+      }
+    },
+    {
+      "block": 68,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 44.0972,
+      "stages_ms": {
+        "object_fetch": 22.4292,
+        "scope_read": 0.2424,
+        "policy": 15.3647,
+        "projection": 0.0286,
+        "authority_write": 2.7152,
+        "authority_commit_close": 3.312
+      }
+    },
+    {
+      "block": 68,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 37.8557,
+      "stages_ms": {
+        "object_fetch": 18.5004,
+        "scope_read": 0.4084,
+        "policy": 15.5381,
+        "projection": 0.0327,
+        "authority_write": 1.2352,
+        "authority_commit_close": 2.1353
+      }
+    },
+    {
+      "block": 68,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 8.2255,
+      "stages_ms": {
+        "object_fetch": 1.216,
+        "scope_read": 0.2077,
+        "policy": 0.0012,
+        "projection": 0.0131,
+        "authority_write": 1.7034,
+        "authority_commit_close": 5.0805
+      }
+    },
+    {
+      "block": 69,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 27.2544,
+      "stages_ms": {
+        "object_fetch": 0.9312,
+        "scope_read": 0.204,
+        "policy": 22.4268,
+        "projection": 0.0366,
+        "authority_write": 1.8335,
+        "authority_commit_close": 1.8158
+      }
+    },
+    {
+      "block": 69,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 27.885,
+      "stages_ms": {
+        "object_fetch": 20.5486,
+        "scope_read": 0.4867,
+        "policy": 0.0026,
+        "projection": 0.0307,
+        "authority_write": 1.9783,
+        "authority_commit_close": 4.8326
+      }
+    },
+    {
+      "block": 69,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.3616,
+      "stages_ms": {
+        "object_fetch": 1.062,
+        "scope_read": 0.2216,
+        "policy": 0.0013,
+        "projection": 0.0136,
+        "authority_write": 0.5299,
+        "authority_commit_close": 1.5296
+      }
+    },
+    {
+      "block": 69,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 8.4935,
+      "stages_ms": {
+        "object_fetch": 0.8489,
+        "scope_read": 0.2069,
+        "policy": 0.7497,
+        "projection": 0.0164,
+        "authority_write": 1.9849,
+        "authority_commit_close": 4.6827
+      }
+    },
+    {
+      "block": 70,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 15.1866,
+      "stages_ms": {
+        "object_fetch": 11.2595,
+        "scope_read": 0.3563,
+        "policy": 0.0017,
+        "projection": 0.0197,
+        "authority_write": 1.3908,
+        "authority_commit_close": 2.1548
+      }
+    },
+    {
+      "block": 70,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 27.9516,
+      "stages_ms": {
+        "object_fetch": 0.8757,
+        "scope_read": 0.207,
+        "policy": 19.7978,
+        "projection": 0.0253,
+        "authority_write": 1.9973,
+        "authority_commit_close": 5.0445
+      }
+    },
+    {
+      "block": 70,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 23.5325,
+      "stages_ms": {
+        "object_fetch": 18.7552,
+        "scope_read": 0.3716,
+        "policy": 1.3076,
+        "projection": 0.0221,
+        "authority_write": 1.6339,
+        "authority_commit_close": 1.4383
+      }
+    },
+    {
+      "block": 70,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 26.0375,
+      "stages_ms": {
+        "object_fetch": 20.455,
+        "scope_read": 0.4151,
+        "policy": 0.0027,
+        "projection": 0.0259,
+        "authority_write": 1.9442,
+        "authority_commit_close": 3.191
+      }
+    },
+    {
+      "block": 71,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 23.0721,
+      "stages_ms": {
+        "object_fetch": 18.9614,
+        "scope_read": 0.2518,
+        "policy": 0.8298,
+        "projection": 0.0183,
+        "authority_write": 0.6237,
+        "authority_commit_close": 2.3829
+      }
+    },
+    {
+      "block": 71,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 5.8147,
+      "stages_ms": {
+        "object_fetch": 0.894,
+        "scope_read": 0.3146,
+        "policy": 0.0014,
+        "projection": 0.015,
+        "authority_write": 1.4305,
+        "authority_commit_close": 3.1512
+      }
+    },
+    {
+      "block": 71,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 31.2359,
+      "stages_ms": {
+        "object_fetch": 24.9082,
+        "scope_read": 0.3256,
+        "policy": 0.0019,
+        "projection": 0.0194,
+        "authority_write": 1.8999,
+        "authority_commit_close": 4.0764
+      }
+    },
+    {
+      "block": 71,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 23.1035,
+      "stages_ms": {
+        "object_fetch": 19.6208,
+        "scope_read": 0.2619,
+        "policy": 0.884,
+        "projection": 0.0204,
+        "authority_write": 0.7397,
+        "authority_commit_close": 1.5725
+      }
+    },
+    {
+      "block": 72,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 5.8452,
+      "stages_ms": {
+        "object_fetch": 0.9744,
+        "scope_read": 0.259,
+        "policy": 0.0013,
+        "projection": 0.0159,
+        "authority_write": 1.4307,
+        "authority_commit_close": 3.16
+      }
+    },
+    {
+      "block": 72,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 3.5658,
+      "stages_ms": {
+        "object_fetch": 0.9704,
+        "scope_read": 0.2062,
+        "policy": 0.7558,
+        "projection": 0.0168,
+        "authority_write": 0.56,
+        "authority_commit_close": 1.0529
+      }
+    },
+    {
+      "block": 72,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 38.568,
+      "stages_ms": {
+        "object_fetch": 16.2341,
+        "scope_read": 0.241,
+        "policy": 15.5734,
+        "projection": 0.0288,
+        "authority_write": 2.1336,
+        "authority_commit_close": 4.3399
+      }
+    },
+    {
+      "block": 72,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 3.7434,
+      "stages_ms": {
+        "object_fetch": 1.064,
+        "scope_read": 0.2228,
+        "policy": 0.0013,
+        "projection": 0.014,
+        "authority_write": 0.5968,
+        "authority_commit_close": 1.841
+      }
+    },
+    {
+      "block": 73,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 28.6503,
+      "stages_ms": {
+        "object_fetch": 0.961,
+        "scope_read": 0.2036,
+        "policy": 22.432,
+        "projection": 0.0321,
+        "authority_write": 2.0678,
+        "authority_commit_close": 2.9496
+      }
+    },
+    {
+      "block": 73,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.3704,
+      "stages_ms": {
+        "object_fetch": 0.9838,
+        "scope_read": 0.2205,
+        "policy": 0.0015,
+        "projection": 0.0141,
+        "authority_write": 0.5024,
+        "authority_commit_close": 2.6448
+      }
+    },
+    {
+      "block": 73,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 32.0654,
+      "stages_ms": {
+        "object_fetch": 25.9912,
+        "scope_read": 0.3702,
+        "policy": 0.0019,
+        "projection": 0.0231,
+        "authority_write": 2.6607,
+        "authority_commit_close": 3.0148
+      }
+    },
+    {
+      "block": 73,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 22.6204,
+      "stages_ms": {
+        "object_fetch": 0.889,
+        "scope_read": 0.1899,
+        "policy": 18.6101,
+        "projection": 0.0406,
+        "authority_write": 0.8846,
+        "authority_commit_close": 2.0025
+      }
+    },
+    {
+      "block": 74,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 28.5118,
+      "stages_ms": {
+        "object_fetch": 21.7993,
+        "scope_read": 0.4151,
+        "policy": 0.0022,
+        "projection": 0.0236,
+        "authority_write": 2.0514,
+        "authority_commit_close": 4.2155
+      }
+    },
+    {
+      "block": 74,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 4.947,
+      "stages_ms": {
+        "object_fetch": 0.8409,
+        "scope_read": 0.2007,
+        "policy": 0.8485,
+        "projection": 0.0164,
+        "authority_write": 0.8081,
+        "authority_commit_close": 2.2289
+      }
+    },
+    {
+      "block": 74,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 42.3881,
+      "stages_ms": {
+        "object_fetch": 23.0196,
+        "scope_read": 0.2198,
+        "policy": 15.304,
+        "projection": 0.0224,
+        "authority_write": 0.6988,
+        "authority_commit_close": 3.1195
+      }
+    },
+    {
+      "block": 74,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.7416,
+      "stages_ms": {
+        "object_fetch": 1.1996,
+        "scope_read": 0.1966,
+        "policy": 0.0013,
+        "projection": 0.0125,
+        "authority_write": 0.6232,
+        "authority_commit_close": 1.7054
+      }
+    },
+    {
+      "block": 75,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 35.573,
+      "stages_ms": {
+        "object_fetch": 13.8601,
+        "scope_read": 0.2335,
+        "policy": 14.7826,
+        "projection": 0.02,
+        "authority_write": 2.248,
+        "authority_commit_close": 4.4245
+      }
+    },
+    {
+      "block": 75,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 22.1522,
+      "stages_ms": {
+        "object_fetch": 19.1701,
+        "scope_read": 0.3724,
+        "policy": 0.0022,
+        "projection": 0.0231,
+        "authority_write": 0.8947,
+        "authority_commit_close": 1.6849
+      }
+    },
+    {
+      "block": 75,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 7.2236,
+      "stages_ms": {
+        "object_fetch": 0.875,
+        "scope_read": 0.2304,
+        "policy": 0.001,
+        "projection": 0.0118,
+        "authority_write": 1.1708,
+        "authority_commit_close": 4.931
+      }
+    },
+    {
+      "block": 75,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 29.5738,
+      "stages_ms": {
+        "object_fetch": 0.78,
+        "scope_read": 0.2054,
+        "policy": 25.4539,
+        "projection": 0.028,
+        "authority_write": 1.5832,
+        "authority_commit_close": 1.5187
+      }
+    },
+    {
+      "block": 76,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 5.782,
+      "stages_ms": {
+        "object_fetch": 0.9222,
+        "scope_read": 0.2181,
+        "policy": 0.0012,
+        "projection": 0.0139,
+        "authority_write": 1.6609,
+        "authority_commit_close": 2.962
+      }
+    },
+    {
+      "block": 76,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.1797,
+      "stages_ms": {
+        "object_fetch": 1.0256,
+        "scope_read": 0.2161,
+        "policy": 0.7263,
+        "projection": 0.0171,
+        "authority_write": 0.5734,
+        "authority_commit_close": 1.6176
+      }
+    },
+    {
+      "block": 76,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 25.1115,
+      "stages_ms": {
+        "object_fetch": 0.9958,
+        "scope_read": 0.231,
+        "policy": 17.9116,
+        "projection": 0.0176,
+        "authority_write": 1.7454,
+        "authority_commit_close": 4.2056
+      }
+    },
+    {
+      "block": 76,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 3.7891,
+      "stages_ms": {
+        "object_fetch": 0.995,
+        "scope_read": 0.2144,
+        "policy": 0.0012,
+        "projection": 0.0132,
+        "authority_write": 0.5212,
+        "authority_commit_close": 2.0406
+      }
+    },
+    {
+      "block": 77,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 6.8775,
+      "stages_ms": {
+        "object_fetch": 0.8425,
+        "scope_read": 0.2402,
+        "policy": 0.7048,
+        "projection": 0.0156,
+        "authority_write": 1.5282,
+        "authority_commit_close": 3.5426
+      }
+    },
+    {
+      "block": 77,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 3.4884,
+      "stages_ms": {
+        "object_fetch": 0.96,
+        "scope_read": 0.1986,
+        "policy": 0.0015,
+        "projection": 0.0134,
+        "authority_write": 0.5109,
+        "authority_commit_close": 1.8005
+      }
+    },
+    {
+      "block": 77,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 5.8346,
+      "stages_ms": {
+        "object_fetch": 1.0496,
+        "scope_read": 0.2222,
+        "policy": 0.0012,
+        "projection": 0.0135,
+        "authority_write": 1.5208,
+        "authority_commit_close": 3.0238
+      }
+    },
+    {
+      "block": 77,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 27.0584,
+      "stages_ms": {
+        "object_fetch": 0.8305,
+        "scope_read": 0.2375,
+        "policy": 22.3526,
+        "projection": 0.0279,
+        "authority_write": 1.3379,
+        "authority_commit_close": 2.2683
+      }
+    },
+    {
+      "block": 78,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.2986,
+      "stages_ms": {
+        "object_fetch": 1.0595,
+        "scope_read": 0.2006,
+        "policy": 0.0013,
+        "projection": 0.0134,
+        "authority_write": 1.2471,
+        "authority_commit_close": 3.7733
+      }
+    },
+    {
+      "block": 78,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 3.9802,
+      "stages_ms": {
+        "object_fetch": 0.9286,
+        "scope_read": 0.2416,
+        "policy": 0.7541,
+        "projection": 0.0161,
+        "authority_write": 0.5201,
+        "authority_commit_close": 1.516
+      }
+    },
+    {
+      "block": 78,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 22.9974,
+      "stages_ms": {
+        "object_fetch": 16.5593,
+        "scope_read": 0.2085,
+        "policy": 0.7734,
+        "projection": 0.0175,
+        "authority_write": 1.8549,
+        "authority_commit_close": 3.58
+      }
+    },
+    {
+      "block": 78,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 2.7729,
+      "stages_ms": {
+        "object_fetch": 1.0295,
+        "scope_read": 0.2256,
+        "policy": 0.0013,
+        "projection": 0.014,
+        "authority_write": 0.4639,
+        "authority_commit_close": 1.0348
+      }
+    },
+    {
+      "block": 79,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 17.3752,
+      "stages_ms": {
+        "object_fetch": 10.6697,
+        "scope_read": 0.2257,
+        "policy": 0.7531,
+        "projection": 0.0171,
+        "authority_write": 1.7111,
+        "authority_commit_close": 3.9947
+      }
+    },
+    {
+      "block": 79,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 20.6532,
+      "stages_ms": {
+        "object_fetch": 18.5044,
+        "scope_read": 0.2743,
+        "policy": 0.0014,
+        "projection": 0.0154,
+        "authority_write": 0.5233,
+        "authority_commit_close": 1.3306
+      }
+    },
+    {
+      "block": 79,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.3444,
+      "stages_ms": {
+        "object_fetch": 0.9462,
+        "scope_read": 0.1969,
+        "policy": 0.0012,
+        "projection": 0.0134,
+        "authority_write": 1.1789,
+        "authority_commit_close": 4.0042
+      }
+    },
+    {
+      "block": 79,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 3.4242,
+      "stages_ms": {
+        "object_fetch": 0.8938,
+        "scope_read": 0.2086,
+        "policy": 0.7732,
+        "projection": 0.0158,
+        "authority_write": 0.5545,
+        "authority_commit_close": 0.9746
+      }
+    },
+    {
+      "block": 80,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.735,
+      "stages_ms": {
+        "object_fetch": 1.0068,
+        "scope_read": 0.1919,
+        "policy": 0.0013,
+        "projection": 0.0133,
+        "authority_write": 1.0791,
+        "authority_commit_close": 2.4388
+      }
+    },
+    {
+      "block": 80,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 23.6583,
+      "stages_ms": {
+        "object_fetch": 0.8335,
+        "scope_read": 0.1995,
+        "policy": 19.3792,
+        "projection": 0.0282,
+        "authority_write": 1.2531,
+        "authority_commit_close": 1.9607
+      }
+    },
+    {
+      "block": 80,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 30.0004,
+      "stages_ms": {
+        "object_fetch": 23.7586,
+        "scope_read": 0.4026,
+        "policy": 1.3337,
+        "projection": 0.0228,
+        "authority_write": 1.3851,
+        "authority_commit_close": 3.0941
+      }
+    },
+    {
+      "block": 80,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.6289,
+      "stages_ms": {
+        "object_fetch": 0.9866,
+        "scope_read": 0.2142,
+        "policy": 0.0015,
+        "projection": 0.0142,
+        "authority_write": 0.3877,
+        "authority_commit_close": 3.0212
+      }
+    },
+    {
+      "block": 81,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.8417,
+      "stages_ms": {
+        "object_fetch": 0.8623,
+        "scope_read": 0.2115,
+        "policy": 0.7465,
+        "projection": 0.0158,
+        "authority_write": 1.292,
+        "authority_commit_close": 1.71
+      }
+    },
+    {
+      "block": 81,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.5484,
+      "stages_ms": {
+        "object_fetch": 0.9025,
+        "scope_read": 0.2338,
+        "policy": 0.0014,
+        "projection": 0.0158,
+        "authority_write": 0.4282,
+        "authority_commit_close": 2.9629
+      }
+    },
+    {
+      "block": 81,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.3506,
+      "stages_ms": {
+        "object_fetch": 0.8274,
+        "scope_read": 0.2544,
+        "policy": 0.0012,
+        "projection": 0.0157,
+        "authority_write": 0.9255,
+        "authority_commit_close": 2.3143
+      }
+    },
+    {
+      "block": 81,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 5.2151,
+      "stages_ms": {
+        "object_fetch": 0.8934,
+        "scope_read": 0.1993,
+        "policy": 0.7103,
+        "projection": 0.0164,
+        "authority_write": 0.4656,
+        "authority_commit_close": 2.9265
+      }
+    },
+    {
+      "block": 82,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.6679,
+      "stages_ms": {
+        "object_fetch": 0.9384,
+        "scope_read": 0.2145,
+        "policy": 0.0013,
+        "projection": 0.0142,
+        "authority_write": 0.928,
+        "authority_commit_close": 2.5679
+      }
+    },
+    {
+      "block": 82,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 33.1486,
+      "stages_ms": {
+        "object_fetch": 13.9851,
+        "scope_read": 0.2278,
+        "policy": 14.5874,
+        "projection": 0.0435,
+        "authority_write": 1.2654,
+        "authority_commit_close": 3.0302
+      }
+    },
+    {
+      "block": 82,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 27.2026,
+      "stages_ms": {
+        "object_fetch": 0.9954,
+        "scope_read": 0.2036,
+        "policy": 21.5707,
+        "projection": 0.0232,
+        "authority_write": 1.7603,
+        "authority_commit_close": 2.645
+      }
+    },
+    {
+      "block": 82,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 2.7334,
+      "stages_ms": {
+        "object_fetch": 1.0061,
+        "scope_read": 0.2013,
+        "policy": 0.0012,
+        "projection": 0.0133,
+        "authority_write": 0.461,
+        "authority_commit_close": 1.0468
+      }
+    },
+    {
+      "block": 83,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 22.2862,
+      "stages_ms": {
+        "object_fetch": 1.7395,
+        "scope_read": 0.2546,
+        "policy": 12.2041,
+        "projection": 0.0339,
+        "authority_write": 2.6069,
+        "authority_commit_close": 5.4417
+      }
+    },
+    {
+      "block": 83,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.1997,
+      "stages_ms": {
+        "object_fetch": 1.7748,
+        "scope_read": 0.2305,
+        "policy": 0.0017,
+        "projection": 0.0151,
+        "authority_write": 0.4181,
+        "authority_commit_close": 1.7557
+      }
+    },
+    {
+      "block": 83,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 27.9222,
+      "stages_ms": {
+        "object_fetch": 23.4705,
+        "scope_read": 0.2103,
+        "policy": 0.0015,
+        "projection": 0.0128,
+        "authority_write": 1.1472,
+        "authority_commit_close": 3.0632
+      }
+    },
+    {
+      "block": 83,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 5.6474,
+      "stages_ms": {
+        "object_fetch": 1.0106,
+        "scope_read": 0.3609,
+        "policy": 1.336,
+        "projection": 0.0168,
+        "authority_write": 0.5183,
+        "authority_commit_close": 2.4009
+      }
+    },
+    {
+      "block": 84,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 28.1122,
+      "stages_ms": {
+        "object_fetch": 23.0974,
+        "scope_read": 0.3959,
+        "policy": 0.0022,
+        "projection": 0.0218,
+        "authority_write": 2.1437,
+        "authority_commit_close": 2.4475
+      }
+    },
+    {
+      "block": 84,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 23.6378,
+      "stages_ms": {
+        "object_fetch": 19.107,
+        "scope_read": 0.2446,
+        "policy": 0.9158,
+        "projection": 0.0182,
+        "authority_write": 0.4741,
+        "authority_commit_close": 2.8738
+      }
+    },
+    {
+      "block": 84,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 41.0833,
+      "stages_ms": {
+        "object_fetch": 21.7814,
+        "scope_read": 0.2421,
+        "policy": 15.0464,
+        "projection": 0.0382,
+        "authority_write": 1.1948,
+        "authority_commit_close": 2.7753
+      }
+    },
+    {
+      "block": 84,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 23.0149,
+      "stages_ms": {
+        "object_fetch": 19.0493,
+        "scope_read": 0.2207,
+        "policy": 0.0016,
+        "projection": 0.0129,
+        "authority_write": 0.4708,
+        "authority_commit_close": 3.2558
+      }
+    },
+    {
+      "block": 85,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 26.9683,
+      "stages_ms": {
+        "object_fetch": 22.3784,
+        "scope_read": 0.2429,
+        "policy": 0.8405,
+        "projection": 0.0174,
+        "authority_write": 1.7526,
+        "authority_commit_close": 1.7323
+      }
+    },
+    {
+      "block": 85,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 22.5323,
+      "stages_ms": {
+        "object_fetch": 18.099,
+        "scope_read": 0.2396,
+        "policy": 0.0015,
+        "projection": 0.0149,
+        "authority_write": 0.4272,
+        "authority_commit_close": 3.7465
+      }
+    },
+    {
+      "block": 85,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.1558,
+      "stages_ms": {
+        "object_fetch": 1.0553,
+        "scope_read": 0.2224,
+        "policy": 0.0013,
+        "projection": 0.0141,
+        "authority_write": 1.112,
+        "authority_commit_close": 1.7473
+      }
+    },
+    {
+      "block": 85,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 6.9757,
+      "stages_ms": {
+        "object_fetch": 1.0722,
+        "scope_read": 0.2044,
+        "policy": 0.7827,
+        "projection": 0.0161,
+        "authority_write": 0.4377,
+        "authority_commit_close": 4.4516
+      }
+    },
+    {
+      "block": 86,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.4793,
+      "stages_ms": {
+        "object_fetch": 1.1649,
+        "scope_read": 0.2194,
+        "policy": 0.0013,
+        "projection": 0.0144,
+        "authority_write": 0.8104,
+        "authority_commit_close": 2.2657
+      }
+    },
+    {
+      "block": 86,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 5.4145,
+      "stages_ms": {
+        "object_fetch": 0.8802,
+        "scope_read": 0.2514,
+        "policy": 0.7978,
+        "projection": 0.0155,
+        "authority_write": 0.4279,
+        "authority_commit_close": 3.0378
+      }
+    },
+    {
+      "block": 86,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 29.7799,
+      "stages_ms": {
+        "object_fetch": 11.417,
+        "scope_read": 0.218,
+        "policy": 14.7495,
+        "projection": 0.0327,
+        "authority_write": 1.7392,
+        "authority_commit_close": 1.6184
+      }
+    },
+    {
+      "block": 86,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.3317,
+      "stages_ms": {
+        "object_fetch": 1.0521,
+        "scope_read": 0.2083,
+        "policy": 0.0015,
+        "projection": 0.0138,
+        "authority_write": 0.3942,
+        "authority_commit_close": 2.6587
+      }
+    },
+    {
+      "block": 87,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 5.329,
+      "stages_ms": {
+        "object_fetch": 0.8651,
+        "scope_read": 0.2529,
+        "policy": 0.7007,
+        "projection": 0.0164,
+        "authority_write": 0.8579,
+        "authority_commit_close": 2.6323
+      }
+    },
+    {
+      "block": 87,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.2161,
+      "stages_ms": {
+        "object_fetch": 0.915,
+        "scope_read": 0.2218,
+        "policy": 0.0013,
+        "projection": 0.0149,
+        "authority_write": 0.4077,
+        "authority_commit_close": 2.6519
+      }
+    },
+    {
+      "block": 87,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 3.8205,
+      "stages_ms": {
+        "object_fetch": 0.8018,
+        "scope_read": 0.2582,
+        "policy": 0.0013,
+        "projection": 0.0143,
+        "authority_write": 0.6707,
+        "authority_commit_close": 2.071
+      }
+    },
+    {
+      "block": 87,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 5.6416,
+      "stages_ms": {
+        "object_fetch": 0.8827,
+        "scope_read": 0.3291,
+        "policy": 0.7917,
+        "projection": 0.017,
+        "authority_write": 0.5562,
+        "authority_commit_close": 3.0615
+      }
+    },
+    {
+      "block": 88,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.1923,
+      "stages_ms": {
+        "object_fetch": 0.8961,
+        "scope_read": 0.2187,
+        "policy": 0.0013,
+        "projection": 0.0134,
+        "authority_write": 0.7096,
+        "authority_commit_close": 1.35
+      }
+    },
+    {
+      "block": 88,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 6.8692,
+      "stages_ms": {
+        "object_fetch": 0.841,
+        "scope_read": 0.2045,
+        "policy": 0.6884,
+        "projection": 0.0163,
+        "authority_write": 1.572,
+        "authority_commit_close": 3.5433
+      }
+    },
+    {
+      "block": 88,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 19.8923,
+      "stages_ms": {
+        "object_fetch": 15.3935,
+        "scope_read": 0.2719,
+        "policy": 0.8495,
+        "projection": 0.0177,
+        "authority_write": 1.0512,
+        "authority_commit_close": 2.3041
+      }
+    },
+    {
+      "block": 88,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 7.3381,
+      "stages_ms": {
+        "object_fetch": 1.0803,
+        "scope_read": 0.2222,
+        "policy": 0.0014,
+        "projection": 0.0138,
+        "authority_write": 1.8164,
+        "authority_commit_close": 4.2006
+      }
+    },
+    {
+      "block": 89,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 44.8124,
+      "stages_ms": {
+        "object_fetch": 24.5809,
+        "scope_read": 0.365,
+        "policy": 15.9763,
+        "projection": 0.0439,
+        "authority_write": 2.0163,
+        "authority_commit_close": 1.8246
+      }
+    },
+    {
+      "block": 89,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.5659,
+      "stages_ms": {
+        "object_fetch": 0.9906,
+        "scope_read": 0.2093,
+        "policy": 0.0012,
+        "projection": 0.0132,
+        "authority_write": 1.2545,
+        "authority_commit_close": 4.0933
+      }
+    },
+    {
+      "block": 89,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 2.9869,
+      "stages_ms": {
+        "object_fetch": 0.9311,
+        "scope_read": 0.221,
+        "policy": 0.0013,
+        "projection": 0.0144,
+        "authority_write": 0.5922,
+        "authority_commit_close": 1.2236
+      }
+    },
+    {
+      "block": 89,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 8.1431,
+      "stages_ms": {
+        "object_fetch": 0.8867,
+        "scope_read": 0.2269,
+        "policy": 1.1238,
+        "projection": 0.0168,
+        "authority_write": 1.3053,
+        "authority_commit_close": 4.5802
+      }
+    },
+    {
+      "block": 90,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 3.8124,
+      "stages_ms": {
+        "object_fetch": 0.816,
+        "scope_read": 0.1982,
+        "policy": 0.0012,
+        "projection": 0.0132,
+        "authority_write": 0.6414,
+        "authority_commit_close": 2.1362
+      }
+    },
+    {
+      "block": 90,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 8.1237,
+      "stages_ms": {
+        "object_fetch": 0.8223,
+        "scope_read": 0.2165,
+        "policy": 0.779,
+        "projection": 0.0181,
+        "authority_write": 2.0875,
+        "authority_commit_close": 4.1967
+      }
+    },
+    {
+      "block": 90,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 4.5881,
+      "stages_ms": {
+        "object_fetch": 0.9201,
+        "scope_read": 0.2205,
+        "policy": 0.6531,
+        "projection": 0.0167,
+        "authority_write": 0.8807,
+        "authority_commit_close": 1.8935
+      }
+    },
+    {
+      "block": 90,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.6734,
+      "stages_ms": {
+        "object_fetch": 0.8342,
+        "scope_read": 0.217,
+        "policy": 0.0013,
+        "projection": 0.0145,
+        "authority_write": 0.5521,
+        "authority_commit_close": 3.0509
+      }
+    },
+    {
+      "block": 91,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 26.0518,
+      "stages_ms": {
+        "object_fetch": 0.9179,
+        "scope_read": 0.2296,
+        "policy": 20.9076,
+        "projection": 0.0259,
+        "authority_write": 1.1119,
+        "authority_commit_close": 2.8547
+      }
+    },
+    {
+      "block": 91,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 6.3791,
+      "stages_ms": {
+        "object_fetch": 1.1259,
+        "scope_read": 0.2082,
+        "policy": 0.0017,
+        "projection": 0.0142,
+        "authority_write": 2.1721,
+        "authority_commit_close": 2.8532
+      }
+    },
+    {
+      "block": 91,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 4.7499,
+      "stages_ms": {
+        "object_fetch": 1.0335,
+        "scope_read": 0.203,
+        "policy": 0.0011,
+        "projection": 0.0137,
+        "authority_write": 0.706,
+        "authority_commit_close": 2.7891
+      }
+    },
+    {
+      "block": 91,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 6.8385,
+      "stages_ms": {
+        "object_fetch": 1.0324,
+        "scope_read": 0.2153,
+        "policy": 0.7858,
+        "projection": 0.0171,
+        "authority_write": 2.0373,
+        "authority_commit_close": 2.7471
+      }
+    },
+    {
+      "block": 92,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 20.9153,
+      "stages_ms": {
+        "object_fetch": 17.5393,
+        "scope_read": 0.2725,
+        "policy": 0.0016,
+        "projection": 0.0172,
+        "authority_write": 1.506,
+        "authority_commit_close": 1.5753
+      }
+    },
+    {
+      "block": 92,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 29.8492,
+      "stages_ms": {
+        "object_fetch": 22.7327,
+        "scope_read": 0.4446,
+        "policy": 1.3894,
+        "projection": 0.0292,
+        "authority_write": 1.9441,
+        "authority_commit_close": 3.3044
+      }
+    },
+    {
+      "block": 92,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 4.78,
+      "stages_ms": {
+        "object_fetch": 1.6561,
+        "scope_read": 0.2564,
+        "policy": 0.7706,
+        "projection": 0.0166,
+        "authority_write": 0.5579,
+        "authority_commit_close": 1.5189
+      }
+    },
+    {
+      "block": 92,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 6.5238,
+      "stages_ms": {
+        "object_fetch": 0.8402,
+        "scope_read": 0.2002,
+        "policy": 0.0012,
+        "projection": 0.013,
+        "authority_write": 1.1633,
+        "authority_commit_close": 4.3029
+      }
+    },
+    {
+      "block": 93,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 16.676,
+      "stages_ms": {
+        "object_fetch": 12.5525,
+        "scope_read": 0.2081,
+        "policy": 0.783,
+        "projection": 0.0261,
+        "authority_write": 1.5093,
+        "authority_commit_close": 1.5933
+      }
+    },
+    {
+      "block": 93,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 28.6336,
+      "stages_ms": {
+        "object_fetch": 22.3597,
+        "scope_read": 0.2513,
+        "policy": 0.0015,
+        "projection": 0.0157,
+        "authority_write": 1.2596,
+        "authority_commit_close": 4.7411
+      }
+    },
+    {
+      "block": 93,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 22.4005,
+      "stages_ms": {
+        "object_fetch": 19.8397,
+        "scope_read": 0.259,
+        "policy": 0.0017,
+        "projection": 0.0158,
+        "authority_write": 0.7522,
+        "authority_commit_close": 1.5278
+      }
+    },
+    {
+      "block": 93,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 8.1648,
+      "stages_ms": {
+        "object_fetch": 1.19,
+        "scope_read": 0.2213,
+        "policy": 0.9413,
+        "projection": 0.0159,
+        "authority_write": 1.4403,
+        "authority_commit_close": 4.3519
+      }
+    },
+    {
+      "block": 94,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 28.7575,
+      "stages_ms": {
+        "object_fetch": 24.8589,
+        "scope_read": 0.2883,
+        "policy": 0.0017,
+        "projection": 0.0175,
+        "authority_write": 1.2202,
+        "authority_commit_close": 2.3669
+      }
+    },
+    {
+      "block": 94,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 42.8543,
+      "stages_ms": {
+        "object_fetch": 20.6328,
+        "scope_read": 0.3152,
+        "policy": 15.0867,
+        "projection": 0.0307,
+        "authority_write": 1.8025,
+        "authority_commit_close": 4.9806
+      }
+    },
+    {
+      "block": 94,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 53.709,
+      "stages_ms": {
+        "object_fetch": 20.6665,
+        "scope_read": 0.2906,
+        "policy": 15.0561,
+        "projection": 0.0307,
+        "authority_write": 5.2357,
+        "authority_commit_close": 12.4241
+      }
+    },
+    {
+      "block": 94,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.5092,
+      "stages_ms": {
+        "object_fetch": 1.0642,
+        "scope_read": 0.2258,
+        "policy": 0.0016,
+        "projection": 0.0148,
+        "authority_write": 0.4009,
+        "authority_commit_close": 2.7981
+      }
+    },
+    {
+      "block": 95,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 5.4895,
+      "stages_ms": {
+        "object_fetch": 1.0562,
+        "scope_read": 0.2215,
+        "policy": 0.778,
+        "projection": 0.0166,
+        "authority_write": 0.8436,
+        "authority_commit_close": 2.5702
+      }
+    },
+    {
+      "block": 95,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 19.102,
+      "stages_ms": {
+        "object_fetch": 15.3506,
+        "scope_read": 0.2358,
+        "policy": 0.0014,
+        "projection": 0.0139,
+        "authority_write": 0.5004,
+        "authority_commit_close": 2.9964
+      }
+    },
+    {
+      "block": 95,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 28.3768,
+      "stages_ms": {
+        "object_fetch": 23.682,
+        "scope_read": 0.2435,
+        "policy": 0.0017,
+        "projection": 0.0153,
+        "authority_write": 1.6132,
+        "authority_commit_close": 2.8173
+      }
+    },
+    {
+      "block": 95,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 5.7712,
+      "stages_ms": {
+        "object_fetch": 0.9867,
+        "scope_read": 0.2035,
+        "policy": 0.8071,
+        "projection": 0.0164,
+        "authority_write": 0.4488,
+        "authority_commit_close": 3.3049
+      }
+    },
+    {
+      "block": 96,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 3.4495,
+      "stages_ms": {
+        "object_fetch": 1.0098,
+        "scope_read": 0.2117,
+        "policy": 0.0016,
+        "projection": 0.0149,
+        "authority_write": 0.7389,
+        "authority_commit_close": 1.4688
+      }
+    },
+    {
+      "block": 96,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 19.05,
+      "stages_ms": {
+        "object_fetch": 0.9951,
+        "scope_read": 0.2304,
+        "policy": 13.3393,
+        "projection": 0.0228,
+        "authority_write": 1.7472,
+        "authority_commit_close": 2.7107
+      }
+    },
+    {
+      "block": 96,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 26.6745,
+      "stages_ms": {
+        "object_fetch": 21.9523,
+        "scope_read": 0.2389,
+        "policy": 0.9079,
+        "projection": 0.0204,
+        "authority_write": 1.3891,
+        "authority_commit_close": 2.1618
+      }
+    },
+    {
+      "block": 96,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 7.0061,
+      "stages_ms": {
+        "object_fetch": 1.2458,
+        "scope_read": 0.2341,
+        "policy": 0.0013,
+        "projection": 0.0147,
+        "authority_write": 1.4948,
+        "authority_commit_close": 4.0115
+      }
+    },
+    {
+      "block": 97,
+      "slot": 0,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 43.9828,
+      "stages_ms": {
+        "object_fetch": 24.9633,
+        "scope_read": 0.2567,
+        "policy": 15.2724,
+        "projection": 0.0291,
+        "authority_write": 1.7756,
+        "authority_commit_close": 1.6815
+      }
+    },
+    {
+      "block": 97,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 24.4226,
+      "stages_ms": {
+        "object_fetch": 19.5036,
+        "scope_read": 0.3392,
+        "policy": 0.0019,
+        "projection": 0.0218,
+        "authority_write": 0.5329,
+        "authority_commit_close": 4.019
+      }
+    },
+    {
+      "block": 97,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 27.6929,
+      "stages_ms": {
+        "object_fetch": 22.8718,
+        "scope_read": 0.5439,
+        "policy": 0.0029,
+        "projection": 0.0314,
+        "authority_write": 2.1075,
+        "authority_commit_close": 2.1307
+      }
+    },
+    {
+      "block": 97,
+      "slot": 3,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 39.6405,
+      "stages_ms": {
+        "object_fetch": 17.0162,
+        "scope_read": 0.2225,
+        "policy": 15.9178,
+        "projection": 0.0647,
+        "authority_write": 2.3425,
+        "authority_commit_close": 4.072
+      }
+    },
+    {
+      "block": 98,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 23.0498,
+      "stages_ms": {
+        "object_fetch": 18.2581,
+        "scope_read": 0.2267,
+        "policy": 0.0013,
+        "projection": 0.0149,
+        "authority_write": 1.7008,
+        "authority_commit_close": 2.8443
+      }
+    },
+    {
+      "block": 98,
+      "slot": 1,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 37.5495,
+      "stages_ms": {
+        "object_fetch": 18.1927,
+        "scope_read": 0.2789,
+        "policy": 15.1333,
+        "projection": 0.0272,
+        "authority_write": 0.801,
+        "authority_commit_close": 3.1123
+      }
+    },
+    {
+      "block": 98,
+      "slot": 2,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 26.0036,
+      "stages_ms": {
+        "object_fetch": 0.9883,
+        "scope_read": 0.202,
+        "policy": 20.6353,
+        "projection": 0.0243,
+        "authority_write": 1.7959,
+        "authority_commit_close": 2.3529
+      }
+    },
+    {
+      "block": 98,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 4.569,
+      "stages_ms": {
+        "object_fetch": 1.061,
+        "scope_read": 0.2516,
+        "policy": 0.0015,
+        "projection": 0.0158,
+        "authority_write": 0.3912,
+        "authority_commit_close": 2.8445
+      }
+    },
+    {
+      "block": 99,
+      "slot": 0,
+      "synchronous": "FULL",
+      "policy": "opa",
+      "total_ms": 29.8789,
+      "stages_ms": {
+        "object_fetch": 0.9726,
+        "scope_read": 0.2209,
+        "policy": 25.0407,
+        "projection": 0.0215,
+        "authority_write": 0.9751,
+        "authority_commit_close": 2.6443
+      }
+    },
+    {
+      "block": 99,
+      "slot": 1,
+      "synchronous": "NORMAL",
+      "policy": "fixed",
+      "total_ms": 24.2471,
+      "stages_ms": {
+        "object_fetch": 19.8844,
+        "scope_read": 0.2296,
+        "policy": 0.0014,
+        "projection": 0.0146,
+        "authority_write": 1.128,
+        "authority_commit_close": 2.9852
+      }
+    },
+    {
+      "block": 99,
+      "slot": 2,
+      "synchronous": "FULL",
+      "policy": "fixed",
+      "total_ms": 25.7665,
+      "stages_ms": {
+        "object_fetch": 22.4623,
+        "scope_read": 0.2444,
+        "policy": 0.0015,
+        "projection": 0.0142,
+        "authority_write": 0.7454,
+        "authority_commit_close": 2.2953
+      }
+    },
+    {
+      "block": 99,
+      "slot": 3,
+      "synchronous": "NORMAL",
+      "policy": "opa",
+      "total_ms": 25.061,
+      "stages_ms": {
+        "object_fetch": 1.0899,
+        "scope_read": 0.2271,
+        "policy": 19.9676,
+        "projection": 0.0229,
+        "authority_write": 1.1277,
+        "authority_commit_close": 2.6219
+      }
+    }
+  ]
+}
